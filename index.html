@@ -831,7 +831,7 @@ body{font-family:Arial,'Helvetica Neue',sans-serif;font-size:13px;color:var(--te
 </head>
 <body>
 <div class="app">
-<aside class="sidebar"><div class="brand"><div class="logo"><span>N<span class="logo-slash">/</span>2</span></div><div class="brandcopy"><b>NFSU2<span>STUDIO</span></b><small>SAVE EDITOR · v1.7.24</small></div></div><div class="nav"><button class="active" data-page="mycars" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M4.1 10.4c2.7-.3 4.8.5 6 2.7M19.9 10.4c-2.7-.3-4.8.5-6 2.7M12 14.5V20.5"/></svg></span><span>ARCADE</span></button><button class="" data-page="overview" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V3m0 2c3.1-2.1 5.1 2 8.2 0 2.6-1.6 4.3-.3 6.8-.9v12c-2.5.6-4.2-.8-6.8.9-3.1 2-5.1-2.1-8.2 0"/><path d="M9 4.9v4.1h4V5.2m3.2-.2v4.1h3.6M5 13h4v4.2m4-8.2v4.2h4"/></svg></span><span>CAREER</span></button></div></aside>
+<aside class="sidebar"><div class="brand"><div class="logo"><span>N<span class="logo-slash">/</span>2</span></div><div class="brandcopy"><b>NFSU2<span>STUDIO</span></b><small>SAVE EDITOR · v1.7.25</small></div></div><div class="nav"><button class="active" data-page="mycars" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M4.1 10.4c2.7-.3 4.8.5 6 2.7M19.9 10.4c-2.7-.3-4.8.5-6 2.7M12 14.5V20.5"/></svg></span><span>ARCADE</span></button><button class="" data-page="overview" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V3m0 2c3.1-2.1 5.1 2 8.2 0 2.6-1.6 4.3-.3 6.8-.9v12c-2.5.6-4.2-.8-6.8.9-3.1 2-5.1-2.1-8.2 0"/><path d="M9 4.9v4.1h4V5.2m3.2-.2v4.1h3.6M5 13h4v4.2m4-8.2v4.2h4"/></svg></span><span>CAREER</span></button></div></aside>
 <main class="main">
 <header class="top"><div><div class="eyebrow" style="">NFS UNDERGROUND 2 / SAVE EDITOR</div><h1 id="title">Arcade</h1><p class="subtitle" id="subtitle">Arcade · 20 Plätze</p></div><div class="top-actions"><div aria-label="Language / Sprache" class="language-switch" role="group"><button aria-pressed="true" class="lang-btn active" data-lang="en" type="button">EN</button><span aria-hidden="true" class="language-divider"></span><button aria-pressed="false" class="lang-btn" data-lang="de" type="button">DE</button></div><button class="btn" id="openTop"><svg aria-hidden="true" class="nfs-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 16V3m0 0L7 8m5-5 5 5M4 15v5h16v-5"></path></svg><span>LADEN</span></button><button class="btn primary" disabled="" id="saveTop"><svg aria-hidden="true" class="nfs-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 17v4h16v-4"></path></svg><span>SPEICHERN</span></button></div></header>
 <div class="message hidden" id="message" role="status"></div>
@@ -851,7 +851,7 @@ body{font-family:Arial,'Helvetica Neue',sans-serif;font-size:13px;color:var(--te
 <div class="mc-car-preview"><div class="mc-preview-top"><span>NFSU2 // GARAGE</span><span id="mcPreviewLabel">TRAFFIC / PREVIEW</span></div><div class="mc-stage" id="mcPreview"></div><img alt="Eigenes Ingame-Fahrzeugbild" class="mc-real-photo hidden" id="mcRealImage"/><div class="mc-image-caption" id="mcPhotoHint">INGAME-BILD LADEN</div></div>
 <div class="mc-photo-actions"><button class="btn small" id="mcAddPhoto" type="button">+ INGAME-BILD</button><button class="btn small" id="mcRemovePhoto" type="button">BILD LÖSCHEN</button><input accept="image/*" class="dropfile" id="mcPhotoFile" type="file"/></div>
 <div class="mc-selection"><div class="mc-selection-head"><span id="mcCurrentSlot">SLOT 06</span><span data-state="off" id="mcCurrentStatus">LEERER SLOT</span></div><h3 id="mcCurrentName">Kein Fahrzeug gespeichert</h3><div class="mc-technical hidden">CAR TYPE <b id="mcCurrentId">–</b> HANDLE <b id="mcCurrentHandle">–</b></div></div>
-<div class="mc-templates-panel"><div class="mc-header-line"><h3 id="mcCatalogTitle">SELECT VEHICLE</h3><span id="mcCatalogCount">31 + 15</span></div><div class="mc-model-filters"><input id="mcCatalogSearch" type="search" placeholder="Search models / Modelle suchen …" aria-label="Search vehicle models"/><select id="mcCatalogType" aria-label="Filter vehicle types"><option value="all">ALL VEHICLES</option><option value="normal">STREET CARS · 31</option><option value="traffic">TRAFFIC CARS · 15</option></select></div><div class="mc-template-grid" id="mcTemplates"></div></div>
+<div class="mc-templates-panel"><div class="mc-header-line"><h3 id="mcCatalogTitle">SELECT VEHICLE</h3><span id="mcCatalogCount">31 + 15</span></div><div class="mc-model-filters"><input id="mcCatalogSearch" type="search" placeholder="Search models / Modelle suchen …" aria-label="Search vehicle models"/><select id="mcCatalogType" aria-label="Filter vehicle types"><option value="all">ALL VEHICLES</option><option value="normal">STREET CARS · 31</option><option value="traffic">TRAFFIC CARS · 15</option><option value="mod">MOD CARS · 3</option></select></div><div class="mc-template-grid" id="mcTemplates"></div></div>
 <div class="mc-install-panel"><div><small>AUSWAHL</small><h4 id="mcTemplateName">Traffic-Coupé</h4><p id="mcTemplateSource">Originalkonfiguration</p></div><div class="mc-install-buttons"><button class="btn primary" id="mcInstallAtNative"><svg aria-hidden="true" class="nfs-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m4 12 5 5L20 6"></path></svg><span>ORIGINALPLATZ</span></button><button class="btn" id="mcInstallAtSelected"><svg aria-hidden="true" class="nfs-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 4v16M4 12h16"></path></svg><span>IN SLOT EINSETZEN*</span></button></div></div>
 <section class="mc-tune-panel" id="mcTuneBody">
 <div class="mc-header-line"><h3>LEISTUNGSTUNING</h3><span id="mcPerfOn">– / 56</span></div>
@@ -898,7 +898,7 @@ body{font-family:Arial,'Helvetica Neue',sans-serif;font-size:13px;color:var(--te
 </section><section class="section" id="page-overview">
 <div class="dropzone" id="startZone"><div class="dicon">📂</div><h3>Deinen NFSU2-Spielstand öffnen</h3><p>ZIP-Export von nfsu2.xyz oder eine einzelne Karriere-Datei hier ablegen</p><button class="btn primary" id="startPick">Datei auswählen</button></div><section class="us17-profile"><h2 class="us17-profile-heading">PROFILE &amp; CAREER PROGRESS</h2><div id="us17ProfileInner"><div class="hidden" id="stats"><div class="cards"><div class="card stat"><div class="label">Aktuelles Guthaben</div><div class="value" id="statMoney">—</div><div class="note">Frei bearbeitbar bis 2,1 Mrd.</div></div><div class="card stat"><div class="label">Karriere</div><div class="value" id="statStage">—</div><div class="note">Aktueller Stufenindex</div></div><div class="card stat"><div class="label">Garagenplätze</div><div class="value" id="statSlots">—</div><div class="note">Inklusive fünf Zusatzplätze</div></div></div>
 <div class="split"><div class="card panel"><h3>Profil bearbeiten</h3><div class="formgrid"><div class="field"><label for="name">Fahrername</label><input autocomplete="off" id="name" maxlength="7"/><div class="hint">Bis zu 7 ASCII-Zeichen.</div></div><div class="field"><label for="money">Geldbetrag ($)</label><input id="money" max="2147483647" min="0" step="1" type="number"/><div class="hint">Wird als 32-Bit-Zahl gespeichert.</div></div></div><div class="inline-action"><button class="btn small" data-cash="999999">999.999 $</button><button class="btn small" data-cash="10000000">10 Mio. $</button><button class="btn small primary" id="applyProfile">Profil übernehmen</button></div><div class="sep"></div><div class="formgrid us17-stage-grid"><div class="field"><label for="stage">Karrierestufe · experimentell</label><select id="stage"><option value="0">0 – Intro</option><option value="1">1 – Stufe 1</option><option value="2">2 – Stufe 2</option><option value="3">3 – Stufe 3</option><option value="4">4 – Stufe 4</option><option value="5">5 – Stufe 5</option><option value="6">6 – Nach Karriere</option></select></div><div class="field us17-stage-action"><button class="btn" id="applyStage">Stufe ändern</button></div></div><p class="micro">Die Stufe ändert nicht automatisch gewonnene Rennen oder Freischalt-Voraussetzungen.</p></div>
-</div></div></div></section><div class="us17-view active" data-us17-view="garage" id="us17-garage"><div class="empty-state" id="garageNone">Öffne zuerst einen Karriere-Spielstand.</div><div class="hidden" id="garageContent"><div class="us17-headline"><h2>GARAGE <small>SELECT A SLOT</small></h2><p>Any of the 31 standard models or the available traffic templates can be selected. Untested combinations are marked experimental.</p></div><div id="us17SlotOneNotice" class="us17-slot-one-notice" role="status" aria-live="polite" hidden></div><div class="garage" id="garageGrid"></div><div class="us17-slot-card"><div class="us17-slot-title"><span>SELECTED SLOT</span><strong id="us17SelectedSlot">SLOT 01</strong></div><div class="us-career-catalog" id="usCareerCatalog"><div class="us-career-catalog-heading"><strong id="usCareerCatalogHeading">SELECT VEHICLE</strong><span id="usCareerCatalogCount">46 VEHICLES</span></div><div class="us-career-catalog-controls"><input type="search" id="usCareerCatalogSearch" placeholder="Search models…" aria-label="Search career vehicles"/><select id="usCareerCatalogType" aria-label="Filter career vehicle types"><option value="all">ALL VEHICLES</option><option value="normal">STREET CARS</option><option value="traffic">TRAFFIC CARS</option></select></div><div class="us-career-catalog-grid" id="usCareerCatalogGrid" aria-label="Career vehicle models"></div></div><div class="us17-slot-tools">
+</div></div></div></section><div class="us17-view active" data-us17-view="garage" id="us17-garage"><div class="empty-state" id="garageNone">Öffne zuerst einen Karriere-Spielstand.</div><div class="hidden" id="garageContent"><div class="us17-headline"><h2>GARAGE <small>SELECT A SLOT</small></h2><p>Any of the 31 standard models or the available traffic templates can be selected. Untested combinations are marked experimental.</p></div><div id="us17SlotOneNotice" class="us17-slot-one-notice" role="status" aria-live="polite" hidden></div><div class="garage" id="garageGrid"></div><div class="us17-slot-card"><div class="us17-slot-title"><span>SELECTED SLOT</span><strong id="us17SelectedSlot">SLOT 01</strong></div><div class="us-career-catalog" id="usCareerCatalog"><div class="us-career-catalog-heading"><strong id="usCareerCatalogHeading">SELECT VEHICLE</strong><span id="usCareerCatalogCount">46 VEHICLES</span></div><div class="us-career-catalog-controls"><input type="search" id="usCareerCatalogSearch" placeholder="Search models…" aria-label="Search career vehicles"/><select id="usCareerCatalogType" aria-label="Filter career vehicle types"><option value="all">ALL VEHICLES</option><option value="normal">STREET CARS</option><option value="traffic">TRAFFIC CARS</option><option value="mod">MOD CARS · 3</option></select></div><div class="us-career-catalog-grid" id="usCareerCatalogGrid" aria-label="Career vehicle models"></div></div><div class="us17-slot-tools">
 <label for="us17CarSelect">ADD / REPLACE CAR</label><select id="us17CarSelect"></select><button class="btn primary" id="us17AddCar" type="button">INSTALL CAR</button><button class="btn small us17-remove-car" id="us17RemoveCar" type="button" disabled>REMOVE CAR</button></div><p class="us17-fine" id="us17AddHint">Standard models use saved donor records. Traffic K01 is confirmed in slot 4; other slots are experimental.</p></div></div></div><div class="us17-view" data-us17-view="edit" id="us17-edit"><div class="us17-view-heading"><h2>SELECTED CAR</h2><p class="hidden"><small id="slotCaption">SLOT 01</small></p></div><div class="split"><div class="card panel us17-edit-inspector"><div class="us18-car-head"><span id="us18SlotBadge" class="us18-slot-badge">SLOT 01</span><h3 id="inspectorTitle">VEHICLE DETAILS</h3><div class="us18-metrics" id="us18Metrics" aria-label="Vehicle upgrade indices">
 <div class="us18-metric"><div class="us18-metric-label" id="us18SpeedLabel">TOP SPEED</div><div class="us18-metric-number" id="us18Speed">—</div><div class="us18-metric-track"><span id="us18SpeedBar"></span></div></div>
 <div class="us18-metric"><div class="us18-metric-label" id="us18AccelLabel">ACCELERATION</div><div class="us18-metric-number" id="us18Accel">—</div><div class="us18-metric-track"><span id="us18AccelBar"></span></div></div>
@@ -1078,6 +1078,16 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     '0150FB80':'Nissan 240SX','0290C04D':'Honda Civic',
     '00004A76':'Peugeot 106','00004EB7':'Peugeot 206',
     '0293FAD7':'Vauxhall / Opel Corsa'}));
+  // Extra NFSU1 car identities recently supported by nfsu2-web mods.
+  // Type hashes use the exact same seed/multiplier as carHash() below.
+  // Installed geometry, correct parts and driving physics require a game build
+  // that includes these mod car types; a save edit alone cannot provide them.
+  const MOD_CARS = new Map([
+    ['03A506B4','Honda S2000 (AP1)'],
+    ['C322F889','Acura Integra Type R'],
+    ['C08C8757','Subaru Impreza 2.5 RS']
+  ]);
+  for(const [hash,name] of MOD_CARS)CARS.set(hash,name);
   // Original vehicle type names in NFSU2's CarTypeInfo table (31..45).
   // Hash uses bStringHash, initial 0xFFFFFFFF, hash = hash*33 + ASCII byte.
   // Traffic cars in saves are experimental. A vehicle type hash does NOT make
@@ -1261,7 +1271,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     w32(g,8,Number(h&0xffffffffn));w32(g,12,Number((h>>32n)&0xffffffffn));
     return g;
   }
-  return {SIZE,GARAGE_SIZE,UNIQUE,CARS,TRAFFIC,carHash,OFF,u32,i32,hex,crc,assertCareer,assertGarage,checkCareer,repairCareer,getName,setName,money,setMoney,stage,setStage,slotInfo,setTraffic,copyPerformance,setUnlocked,setUnique,replaceIdentity,unlockCategory,unlockAllParts,restoreUnlockedParts,partsAvailability,DYNO_EVENTS,DYNO_CONTROLS,dynoData,dynoWrite,dynoReset,dynoPriority,garageFingerprint,storedGarageFingerprint,garagePairValid,repairGarageFingerprint};
+  return {SIZE,GARAGE_SIZE,UNIQUE,CARS,MOD_CARS,TRAFFIC,carHash,OFF,u32,i32,hex,crc,assertCareer,assertGarage,checkCareer,repairCareer,getName,setName,money,setMoney,stage,setStage,slotInfo,setTraffic,copyPerformance,setUnlocked,setUnique,replaceIdentity,unlockCategory,unlockAllParts,restoreUnlockedParts,partsAvailability,DYNO_EVENTS,DYNO_CONTROLS,dynoData,dynoWrite,dynoReset,dynoPriority,garageFingerprint,storedGarageFingerprint,garagePairValid,repairGarageFingerprint};
 });
 
 </script><!-- car-images.js -->
@@ -1454,9 +1464,10 @@ window.UndergroundEmptyTemplates = Uint8Array.from(atob("AAAAAAAAAAAAAAAAAAAAAAI
  // career records share the payload, but their first five header dwords differ.
  // Models without a same-identity donor require experimental default generation.
  function catalogAll(){
-   const normals=[...core.CARS.entries()].map(([key,name])=>({id:'N:'+key,key,name,kind:'regular',traffic:false}));
+   const normals=[...core.CARS.entries()].filter(([key])=>!core.MOD_CARS.has(key)).map(([key,name])=>({id:'N:'+key,key,name,kind:'regular',traffic:false}));
+   const mods=[...core.MOD_CARS.entries()].map(([key,name])=>({id:'M:'+key,key,name,kind:'regular',traffic:false,mod:true,experimental:true}));
    const traffic=core.TRAFFIC.map(x=>({id:'T:'+x.id,key:x.key,name:x.name,kind:meta(x.hash).kind,traffic:true,source:catalog().find(t=>t.key===x.key)?.slot||null}));
-   return {normals,traffic,all:[...normals,...traffic]};
+   return {normals,mods,traffic,all:[...normals,...mods,...traffic]};
  }
  function nativeHandle(slot){return ((slot<=10?0x6996C982:0x9C6FFA29)+slot)>>>0;}
  function bindRecord(d,slot){
@@ -1466,7 +1477,7 @@ window.UndergroundEmptyTemplates = Uint8Array.from(atob("AAAAAAAAAAAAAAAAAAAAAAI
    v.setUint32(b+12,1,true);v.setUint32(b+16,2,true);v.setUint32(b+20,1,true);
  }
  function installAny(d,garage,slot,modelId){
-   assert(d);n(slot);if(typeof modelId!=='string'||!/^([NT]):[A-Z0-9_]+$/.test(modelId))throw Error('Invalid car selection.');
+   assert(d);n(slot);if(typeof modelId!=='string'||!/^([NTM]):[A-Z0-9_]+$/.test(modelId))throw Error('Invalid car selection.');
    const selection=catalogAll().all.find(x=>x.id===modelId);if(!selection)throw Error('Unknown vehicle model.');
    if(selection.traffic){if(!selection.source)throw Error('No complete Traffic Car template available.');
      const result=install(d,selection.source,slot);return {...result,method:'traffic-template',experimental:slot!==selection.source};}
@@ -1513,7 +1524,7 @@ window.UndergroundEmptyTemplates = Uint8Array.from(atob("AAAAAAAAAAAAAAAAAAAAAAI
    d.set(newRecord,dest);bindRecord(d,slot);
    const out=info(d,slot);
    if(!out.active||out.key!==selection.key){d.set(saved,dest);throw Error('Failed to initialize the selected arcade model.');}
-   return {...out,method,experimental:method==='generated-stock-experimental'};
+   return {...out,method,experimental:!!selection.mod||method==='generated-stock-experimental'};
  }
  // Drag-to-move: a drop on an occupied slot swaps complete configurations;
  // a drop on an empty slot moves the car and empties the source. Rebind only
@@ -2113,11 +2124,11 @@ function recordUndo(s){undo={slice:s.save.slice(C.BASE,C.END),when:Date.now()};}
 function execute(note,mutator){const s=activeContext();if(!s)return;try{recordUndo(s);mutator(s.save);notify(note);render();}catch(e){undo=null;window.UndergroundLabHost.message(e.message,true);}}
 function chooseTemplate(){return catalog.find(x=>x.id===selectedModel)||catalog.find(x=>x.id==='T:COUPE')||catalog[0];}
 function renderCatalog(){const el=$('mcTemplates');el.replaceChildren();
- const shown=catalog.filter(c=>(catalogType==='all'||(catalogType==='normal'&&!c.traffic)||(catalogType==='traffic'&&c.traffic))&&(vehicleLabel(c).toLowerCase().includes(catalogSearch.toLowerCase())||c.key.toLowerCase().includes(catalogSearch.toLowerCase())||c.id.toLowerCase().includes(catalogSearch.toLowerCase())));
+ const shown=catalog.filter(c=>(catalogType==='all'||(catalogType==='normal'&&!c.traffic&&!c.mod)||(catalogType==='traffic'&&c.traffic)||(catalogType==='mod'&&c.mod))&&(vehicleLabel(c).toLowerCase().includes(catalogSearch.toLowerCase())||c.key.toLowerCase().includes(catalogSearch.toLowerCase())||c.id.toLowerCase().includes(catalogSearch.toLowerCase())));
  for(const car of shown){const btn=document.createElement('button');btn.className='mc-template'+(selectedModel===car.id?' selected':'');btn.type='button';
  btn.innerHTML=`<span class="mc-template-icon">${car.traffic?window.NFSStudioIcons.traffic:window.NFSStudioIcons.street}</span><span class="mc-template-copy"><b></b><small></small></span><span class="mc-template-tick"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m8 5 7 7-7 7"/></svg></span>`;
  btn.querySelector('b').textContent=vehicleLabel(car);
- btn.querySelector('small').textContent=car.traffic?bilingual('TRAFFIC CAR','VERKEHRSFAHRZEUG'):bilingual('STREET CAR','STRASSENFAHRZEUG');
+ btn.querySelector('small').textContent=car.traffic?bilingual('TRAFFIC CAR','VERKEHRSFAHRZEUG'):(car.mod?bilingual('MOD CAR · GAME MOD REQUIRED','MOD-AUTO · SPIEL-MOD ERFORDERLICH'):bilingual('STREET CAR','STRASSENFAHRZEUG'));
  const art=window.USCarImages?.make(car.key,'','mc-template-vehicle-art');if(art){art.alt='';btn.insertBefore(art,btn.querySelector('.mc-template-copy'));}
  btn.onclick=()=>{selectedModel=car.id;previewChoice=true;if(car.source)selectedTemplate=car.source;render();};el.append(btn);}
  $('mcCatalogCount').textContent=shown.length+' / '+catalog.length;
@@ -2148,7 +2159,7 @@ function renderSlots(s){const all=C.list(s.save),el=$('mcSlots');el.replaceChild
 
  $('mcNoResults').classList.toggle('hidden',!!shown.length);$('mcCount').textContent=all.filter(x=>x.active).length+' / 20';$('mcTrafficCount').textContent=all.filter(x=>x.active&&x.traffic).length;
 }
-function renderInspector(s){const c=C.info(s.save,selectedSlot),t=chooseTemplate();$('mcCurrentSlot').textContent='SLOT '+fmt(selectedSlot);$('mcCurrentStatus').textContent=c.active?(c.traffic?'TRAFFIC CAR':bilingual('STREET CAR','STRASSENFAHRZEUG')):bilingual('EMPTY SLOT','LEERER SLOT');$('mcCurrentStatus').dataset.state=c.active?'on':'off';$('mcCurrentName').textContent=c.active?c.name:bilingual('No car saved','Kein Fahrzeug gespeichert');$('mcCurrentId').textContent=c.active?'0x'+c.key:'–';$('mcCurrentHandle').textContent=c.active?'0x'+core.hex(c.handle):'–';$('mcPreview').innerHTML=shape(c.active?c.kind:t.kind);$('mcPreviewLabel').textContent=c.active?(labels[c.kind]||'CUSTOM'):(labels[t.kind]||'TRAFFIC')+' / PREVIEW';$('mcTemplateName').textContent=vehicleLabel(t);$('mcTemplateSource').textContent=t.traffic?(t.source?'Traffic-Mod · Originalplatz '+fmt(t.source):'Traffic · no template'):'Street Car · Career / Stock source';
+function renderInspector(s){const c=C.info(s.save,selectedSlot),t=chooseTemplate();$('mcCurrentSlot').textContent='SLOT '+fmt(selectedSlot);$('mcCurrentStatus').textContent=c.active?(c.traffic?'TRAFFIC CAR':bilingual('STREET CAR','STRASSENFAHRZEUG')):bilingual('EMPTY SLOT','LEERER SLOT');$('mcCurrentStatus').dataset.state=c.active?'on':'off';$('mcCurrentName').textContent=c.active?c.name:bilingual('No car saved','Kein Fahrzeug gespeichert');$('mcCurrentId').textContent=c.active?'0x'+c.key:'–';$('mcCurrentHandle').textContent=c.active?'0x'+core.hex(c.handle):'–';$('mcPreview').innerHTML=shape(c.active?c.kind:t.kind);$('mcPreviewLabel').textContent=c.active?(labels[c.kind]||'CUSTOM'):(labels[t.kind]||'TRAFFIC')+' / PREVIEW';$('mcTemplateName').textContent=vehicleLabel(t);$('mcTemplateSource').textContent=t.traffic?(t.source?'Traffic-Mod · Originalplatz '+fmt(t.source):'Traffic · no template'):(t.mod?bilingual('MOD CAR · requires compatible game build','MOD-AUTO · benötigt passende Spielversion'):'Street Car · Career / Stock source');
  $('mcInstallAtNative').classList.toggle('hidden',!t.traffic||!t.source);$('mcInstallAtNative').disabled=!t.traffic||!t.source;$('mcInstallAtNative').innerHTML='<span>ORIGINALPLATZ '+fmt(t.source||1)+'</span>';$('mcInstallAtSelected').innerHTML='<span>INSTALL IN SLOT '+fmt(selectedSlot)+'</span>'; 
  $('mcRemove').disabled=!c.active;$('mcCopy').disabled=!c.active;
  $('mcCopyTarget').replaceChildren();for(let i=1;i<=20;i++){if(i===selectedSlot)continue;const opt=document.createElement('option');opt.value=i;opt.textContent='Slot '+fmt(i)+(C.info(s.save,i).active?' · belegt':' · frei');$('mcCopyTarget').append(opt);}
@@ -3229,7 +3240,8 @@ function trafficCatalog(){
 }
 function modelOptions(){const locale=lang()==='de'?'de':'en';
  const collator=new Intl.Collator(locale,{sensitivity:'base',numeric:true});
- const cars=[...S.CARS.entries()].sort((a,b)=>collator.compare(a[1],b[1])).map(([key,name])=>['N:'+key,name]);
+ const cars=[...S.CARS.entries()].filter(([key])=>!S.MOD_CARS.has(key)).sort((a,b)=>collator.compare(a[1],b[1])).map(([key,name])=>['N:'+key,name]);
+ const mods=[...S.MOD_CARS.entries()].sort((a,b)=>collator.compare(a[1],b[1])).map(([key,name])=>['M:'+key,name]);
  const {available,missing,templateByKey}=trafficCatalog();
  const show=c=>window.USDisplayTraffic?.(c.id)||c.name;
  const sort=(x,y)=>collator.compare(show(x),show(y));
@@ -3241,17 +3253,18 @@ function modelOptions(){const locale=lang()==='de'?'de':'en';
  });
  const unavailableOptions=[...missing].sort(sort).map(c=>['U:'+c.id,`${show(c)} · ${tr('no template','keine Vorlage')}`]);
  return [['','— '+tr('Select a vehicle','Fahrzeug auswählen')+' —'],['heading','── '+tr('STANDARD CARS (31)','NORMALE AUTOS (31)')+' ──'],...cars,
+ ['mods','── '+tr('MOD CARS (3) · GAME MOD REQUIRED','MOD-AUTOS (3) · SPIEL-MOD ERFORDERLICH')+' ──'],...mods,
  ['traffic','── TRAFFIC CARS ('+availableOptions.length+') ──'],...availableOptions,
  ...(unavailableOptions.length?[['unavailable','── '+tr('NOT INSTALLABLE YET','NOCH NICHT HINZUFÜGBAR')+' ──'],...unavailableOptions]:[])];}
 function getCurrent(){const c=h();return c?.loaded?S.slotInfo(c.save,c.garage,c.slot):null;}
 function renderCareerCatalog(){
  const grid=$('usCareerCatalogGrid'),select=$('us17CarSelect');if(!grid||!select)return;
  const de=lang()==='de',search=($('usCareerCatalogSearch')?.value||'').trim().toLocaleLowerCase(),type=$('usCareerCatalogType')?.value||'all';
- const models=modelOptions().filter(([value])=>/^[NT]:/.test(value));
- const shown=models.filter(([value,label])=>(type==='all'||type==='traffic'&&value.startsWith('T:')||type==='normal'&&value.startsWith('N:'))&&label.toLocaleLowerCase().includes(search));
+ const models=modelOptions().filter(([value])=>/^[NTM]:/.test(value));
+ const shown=models.filter(([value,label])=>(type==='all'||type==='traffic'&&value.startsWith('T:')||type==='normal'&&value.startsWith('N:')||type==='mod'&&value.startsWith('M:'))&&label.toLocaleLowerCase().includes(search));
  grid.replaceChildren();
  for(const [value,label] of shown){
-   const isTraffic=value.startsWith('T:');
+   const isTraffic=value.startsWith('T:'),isMod=value.startsWith('M:');
    const key=isTraffic?S.TRAFFIC.find(x=>x.id===value.slice(2))?.key:value.slice(2);
    const button=document.createElement('button');button.type='button';
    button.className='us-career-model'+(select.value===value?' selected':'');
@@ -3261,7 +3274,7 @@ function renderCareerCatalog(){
    const image=key&&window.USCarImages?.make(key,'','us-career-model-art');if(image){image.alt='';photo.append(image);}
    const copy=document.createElement('span');copy.className='us-career-model-label';
    const title=document.createElement('b');title.textContent=label.split(' · ')[0];
-   const subtitle=document.createElement('small');subtitle.textContent=isTraffic?(de?'TRAFFIC CAR':'TRAFFIC CAR'):(de?'STRASSENFAHRZEUG':'STREET CAR');
+   const subtitle=document.createElement('small');subtitle.textContent=isTraffic?'TRAFFIC CAR':isMod?(de?'MOD-AUTO · BENÖTIGT SPIEL-MOD':'MOD CAR · REQUIRES GAME MOD'):(de?'STRASSENFAHRZEUG':'STREET CAR');
    copy.append(title,subtitle);button.append(glyph,copy,photo);
    button.onclick=()=>{select.value=value;renderCareerCatalog();};grid.append(button);
  }
@@ -3272,6 +3285,7 @@ function renderCareerCatalog(){
  types[0].textContent=tr('ALL VEHICLES','ALLE FAHRZEUGE');
  types[1].textContent=tr('STREET CARS','STRASSENFAHRZEUGE');
  types[2].textContent='TRAFFIC CARS';
+ types[3].textContent=tr('MOD CARS (3)','MOD-AUTOS (3)');
 }
 function renderSelector(){const select=$('us17CarSelect'),c=h();
  const car=c?.loaded?getCurrent():null;
@@ -3279,7 +3293,7 @@ function renderSelector(){const select=$('us17CarSelect'),c=h();
  const changedSlot=!lastSelection||!signature||lastSelection.save!==signature.save||lastSelection.slot!==signature.slot||lastSelection.key!==signature.key||lastSelection.owned!==signature.owned;
  const prev=changedSlot?'':select.value;
  cloneOptions(select,modelOptions(),prev);
- for(const o of select.options)if(['heading','traffic','unavailable'].includes(o.value)||o.value.startsWith('U:'))o.disabled=true;
+ for(const o of select.options)if(['heading','mods','traffic','unavailable'].includes(o.value)||o.value.startsWith('U:'))o.disabled=true;
  if(!c?.loaded){renderCareerCatalog();$('us17AddCar').disabled=true;$('us17RemoveCar').disabled=true;$('us17SlotOneNotice').hidden=true;lastSelection=null;return;}
  $('us17AddCar').disabled=false;
  $('us17RemoveCar').disabled=c.slot===1||!car?.owned||!!car?.locked;
@@ -3294,7 +3308,7 @@ function renderSelector(){const select=$('us17CarSelect'),c=h();
  );
  $('us17SelectedSlot').textContent='SLOT '+String(c.slot).padStart(2,'0')+(car?.owned?' · '+carName(car):' · '+tr('EMPTY','LEER'));
  if(changedSlot){
-  const current=car?.owned?(car.traffic?'T:'+car.traffic.id:'N:'+car.key):'';
+  const current=car?.owned?(car.traffic?'T:'+car.traffic.id:(S.MOD_CARS.has(car.key)?'M:':'N:')+car.key):'';
   select.value=[...select.options].some(o=>o.value===current)?current:'';
  }
  lastSelection=signature;
@@ -3354,19 +3368,19 @@ function chooseDonor(c,target,key){const all=[];for(let n=1;n<=allCount(c);n++){
  return all.find(x=>x.key===key)?.n || all.find(x=>!x.traffic)?.n || all[0].n;}
 function writeHash(d,off,hash){new DataView(d.buffer,d.byteOffset,d.byteLength).setUint32(off,hash>>>0,true);}
 function installCar(){const c=h();if(!c?.loaded)return warn(tr('Open a save first.','Zuerst Spielstand laden.'));
- const value=$('us17CarSelect').value;if(!/^[NT]:/.test(value))return warn(tr('Select a car.','Bitte ein Auto auswählen.'));
- const target=c.slot,car=S.slotInfo(c.save,c.garage,target),traffic=value.startsWith('T:');
+ const value=$('us17CarSelect').value;if(!/^[NTM]:/.test(value))return warn(tr('Select a car.','Bitte ein Auto auswählen.'));
+ const target=c.slot,car=S.slotInfo(c.save,c.garage,target),traffic=value.startsWith('T:'),modCar=value.startsWith('M:');
  const spec=traffic?S.TRAFFIC.find(x=>x.id===value.slice(2)):null;
  const hash=traffic?spec?.hash:parseInt(value.slice(2),16),key=hex8(hash);
  if(!Number.isFinite(hash)||traffic&&!spec)return;
  const reconstructed=traffic?trafficCatalog().templateByKey.get(key)?.generated:false;
- const experimental=traffic?(reconstructed||target!==4 || spec.id!=='COUPE'):(!Array.from({length:allCount(c)},(_,i)=>S.slotInfo(c.save,c.garage,i+1)).some(x=>x.key===key&&x.owned));
+ const experimental=traffic?(reconstructed||target!==4 || spec.id!=='COUPE'):(modCar||!Array.from({length:allCount(c)},(_,i)=>S.slotInfo(c.save,c.garage,i+1)).some(x=>x.key===key&&x.owned));
  const explanation=traffic?
  (reconstructed?tr(
  'EXPERIMENTAL RECONSTRUCTION: this vehicle does not have an original mod template. Its record is copied from '+(spec.id==='MINIVAN'?'Panel Van':'Hatchback 2')+' and only the identity is changed. The user confirmed this reconstructed model is driveable in career mode. Performance tuning remains unverified. An arcade configuration may also be overwritten. Import only into a backed-up save.',
  'EXPERIMENTELLE REKONSTRUKTION: Für dieses Fahrzeug gibt es keine originale Mod-Vorlage. Der Datensatz stammt von '+(spec.id==='MINIVAN'?'Panel Van':'Kleinwagen 2')+'; nur die Fahrzeug-ID wurde geändert. Das rekonstruierte Modell wurde in der Karriere vom Nutzer als fahrbar bestätigt. Leistungstuning ist noch nicht bestätigt. Eine Arcade-Konfiguration kann ebenfalls überschrieben werden. Nur mit Backup testen.'
  ):tr('The Traffic Coupe K01 was tested in career slot 4. Other traffic models and slots are experimental.','Traffic-Coupé K01 wurde in Karriereplatz 4 getestet. Andere Traffic-Autos und Plätze sind experimentell.')):
- tr('Existing models use saved donor data. Performance always starts at stock. Factory appearance for unseen models is not guaranteed.','Bekannte Modelle nutzen gespeicherte Spenderdaten. Leistung startet immer auf Serie. Originaloptik unbekannter Modelle ist nicht garantiert.');
+ (modCar?tr('MOD CAR: Requires a game installation supporting this additional car type. A matching saved car is preferred as donor; otherwise appearance and drivability are unverified. Export only with a backup.','MOD-AUTO: Das Spiel muss diesen zusätzlichen Fahrzeugtyp unterstützen. Ein vorhandenes gleiches Modell wird bevorzugt als Spender verwendet; ansonsten sind Optik und Fahrbarkeit unbestätigt. Nur mit Backup exportieren.'):tr('Existing models use saved donor data. Performance always starts at stock. Factory appearance for unseen models is not guaranteed.','Bekannte Modelle nutzen gespeicherte Spenderdaten. Leistung startet immer auf Serie. Originaloptik unbekannter Modelle ist nicht garantiert.')); 
  if(!confirm(tr(`Install ${traffic?(window.USDisplayTraffic?.(spec.id)||spec.name):S.CARS.get(key)} in slot ${target}? This ${car.owned?'replaces '+car.model:'fills the empty slot'}.\nPerformance upgrades and Dyno will be reset to stock.\n\n${explanation}\nKeep a backup.`,
  `${traffic?(window.USDisplayTraffic?.(spec.id)||spec.name):S.CARS.get(key)} in Platz ${target} einsetzen? ${car.owned?'Ersetzt '+car.model:'Befüllt den leeren Platz'}.\nLeistungs-Upgrades und Dyno werden auf Serie gesetzt.\n\n${explanation}\nBackup behalten.`)))return;
  const backup=new Uint8Array(c.save),garageBackup=c.garage&&new Uint8Array(c.garage);
