@@ -831,7 +831,7 @@ body{font-family:Arial,'Helvetica Neue',sans-serif;font-size:13px;color:var(--te
 </head>
 <body>
 <div class="app">
-<aside class="sidebar"><div class="brand"><div class="logo"><span>N<span class="logo-slash">/</span>2</span></div><div class="brandcopy"><b>NFSU2<span>STUDIO</span></b><small>SAVE EDITOR · v1.7.27</small></div></div><div class="nav"><button class="active" data-page="mycars" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M4.1 10.4c2.7-.3 4.8.5 6 2.7M19.9 10.4c-2.7-.3-4.8.5-6 2.7M12 14.5V20.5"/></svg></span><span>ARCADE</span></button><button class="" data-page="overview" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V3m0 2c3.1-2.1 5.1 2 8.2 0 2.6-1.6 4.3-.3 6.8-.9v12c-2.5.6-4.2-.8-6.8.9-3.1 2-5.1-2.1-8.2 0"/><path d="M9 4.9v4.1h4V5.2m3.2-.2v4.1h3.6M5 13h4v4.2m4-8.2v4.2h4"/></svg></span><span>CAREER</span></button></div></aside>
+<aside class="sidebar"><div class="brand"><div class="logo"><span>N<span class="logo-slash">/</span>2</span></div><div class="brandcopy"><b>NFSU2<span>STUDIO</span></b><small>SAVE EDITOR · v1.7.28</small></div></div><div class="nav"><button class="active" data-page="mycars" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M4.1 10.4c2.7-.3 4.8.5 6 2.7M19.9 10.4c-2.7-.3-4.8.5-6 2.7M12 14.5V20.5"/></svg></span><span>ARCADE</span></button><button class="" data-page="overview" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V3m0 2c3.1-2.1 5.1 2 8.2 0 2.6-1.6 4.3-.3 6.8-.9v12c-2.5.6-4.2-.8-6.8.9-3.1 2-5.1-2.1-8.2 0"/><path d="M9 4.9v4.1h4V5.2m3.2-.2v4.1h3.6M5 13h4v4.2m4-8.2v4.2h4"/></svg></span><span>CAREER</span></button></div></aside>
 <main class="main">
 <header class="top"><div><div class="eyebrow" style="">NFS UNDERGROUND 2 / SAVE EDITOR</div><h1 id="title">Arcade</h1><p class="subtitle" id="subtitle">Arcade · 20 Plätze</p></div><div class="top-actions"><div aria-label="Language / Sprache" class="language-switch" role="group"><button aria-pressed="true" class="lang-btn active" data-lang="en" type="button">EN</button><span aria-hidden="true" class="language-divider"></span><button aria-pressed="false" class="lang-btn" data-lang="de" type="button">DE</button></div><button class="btn" id="openTop"><svg aria-hidden="true" class="nfs-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 16V3m0 0L7 8m5-5 5 5M4 15v5h16v-5"></path></svg><span>LADEN</span></button><button class="btn primary" disabled="" id="saveTop"><svg aria-hidden="true" class="nfs-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 17v4h16v-4"></path></svg><span>SPEICHERN</span></button></div></header>
 <div class="message hidden" id="message" role="status"></div>
@@ -1275,12 +1275,12 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 
 </script><!-- car-images.js -->
 <script>
-/* Underground Studio v1.6.1: bundled regular-car artwork supplied by user.
-   Keyed by the NFSU2 vehicle hash; traffic art uses verified original IDs; All 15 traffic car models now have user-supplied screenshots.
+/* NFSU2 Studio v1.7.28: bundled regular, traffic and UG1-mod artwork supplied by user.
+   Regular cars keyed by base hash, UG1 cars by distinct MODPARTS identity; traffic art uses verified original IDs.
    No network requests. Standalone HTML gets embedded data while ZIP uses images/.
 */
 (()=>{'use strict';
-const files = {"0000DB7C":"images/01_Acura_RSX.webp","00000453":"images/02_Audi_A3.webp","000006E7":"images/03_Audi_TT.webp","CF704771":"images/04_Cadillac_Escalade.webp","02CA04DF":"images/05_Ford_Focus.webp","35165819":"images/06_Ford_Mustang.webp","0290C04D":"images/07_Honda_Civic.webp","6126DD4D":"images/08_Hummer_H2.webp","04FD0522":"images/09_Hyundai_Coupe.webp","0000A86E":"images/10_Infinity_G35.webp","030236EE":"images/11_Lexus_IS300.webp","0219C94A":"images/12_Lincoln_Navigator.webp","03455D6B":"images/13_Mazda_MX5.webp","0000DC00":"images/14_Mazda_RX7.webp","0000DC01":"images/15_Mazda_RX8.webp","2D7C9B5D":"images/16_Mitsubishi_3000GT.webp","7502DA84":"images/17_Mitsubishi_Eclipse.webp","09D2EFF6":"images/18_Mitsubishi_Lancer.webp","0150FB80":"images/19_Nissan_240SX.webp","000AC6D1":"images/20_Nissan_350Z.webp","79AEBFEC":"images/21_Nissan_Sentra.webp","BE48375E":"images/22_Nissan_Sykline.webp","00004A76":"images/23_Peugeot_106.webp","00004EB7":"images/24_Peugeot_206.webp","0000ACC9":"images/25_Pontiac_GTO.webp","CF4458F8":"images/26_Subaru_WRX_STi.webp","545AEC60":"images/27_Toyota_Celica.webp","F77C13EB":"images/28_Toyota_Corolla.webp","03B8C48A":"images/29_Toyota_Supra.webp","0293FAD7":"images/30_Vauxhaul_Opel_Corsa.webp","00163087":"images/31_Volkswagen_Golf.webp","43A98EA7":"images/traffic/AMBULANCE.webp","000097A9":"images/traffic/BUS.webp","0294073B":"images/traffic/COUPE.webp","83FBE66E":"images/traffic/FIRETRUCK.webp","AAF20CDA":"images/traffic/HATCHBACK02.webp","A90CA25B":"images/traffic/PARCELVAN.webp","72F17A0B":"images/traffic/PICKUP.webp","0000DFFD":"images/traffic/SUV.webp","F27F6A53":"images/traffic/4DR_SEDAN.webp","90035175":"images/traffic/4DR_SEDAN02.webp","001D1775":"images/traffic/TAXI.webp","7BC0CF17":"images/traffic/TAXI02.webp","9F4E0878":"images/traffic/HATCHBACK.webp","EAF7FC91":"images/traffic/MINIVAN.webp","A69DA174":"images/traffic/PANELVAN.webp"};
+const files = {"0000DB7C":"images/01_Acura_RSX.webp","00000453":"images/02_Audi_A3.webp","000006E7":"images/03_Audi_TT.webp","CF704771":"images/04_Cadillac_Escalade.webp","02CA04DF":"images/05_Ford_Focus.webp","35165819":"images/06_Ford_Mustang.webp","0290C04D":"images/07_Honda_Civic.webp","6126DD4D":"images/08_Hummer_H2.webp","04FD0522":"images/09_Hyundai_Coupe.webp","0000A86E":"images/10_Infinity_G35.webp","030236EE":"images/11_Lexus_IS300.webp","0219C94A":"images/12_Lincoln_Navigator.webp","03455D6B":"images/13_Mazda_MX5.webp","0000DC00":"images/14_Mazda_RX7.webp","0000DC01":"images/15_Mazda_RX8.webp","2D7C9B5D":"images/16_Mitsubishi_3000GT.webp","7502DA84":"images/17_Mitsubishi_Eclipse.webp","09D2EFF6":"images/18_Mitsubishi_Lancer.webp","0150FB80":"images/19_Nissan_240SX.webp","000AC6D1":"images/20_Nissan_350Z.webp","79AEBFEC":"images/21_Nissan_Sentra.webp","BE48375E":"images/22_Nissan_Sykline.webp","00004A76":"images/23_Peugeot_106.webp","00004EB7":"images/24_Peugeot_206.webp","0000ACC9":"images/25_Pontiac_GTO.webp","CF4458F8":"images/26_Subaru_WRX_STi.webp","545AEC60":"images/27_Toyota_Celica.webp","F77C13EB":"images/28_Toyota_Corolla.webp","03B8C48A":"images/29_Toyota_Supra.webp","0293FAD7":"images/30_Vauxhaul_Opel_Corsa.webp","00163087":"images/31_Volkswagen_Golf.webp","43A98EA7":"images/traffic/AMBULANCE.webp","000097A9":"images/traffic/BUS.webp","0294073B":"images/traffic/COUPE.webp","83FBE66E":"images/traffic/FIRETRUCK.webp","AAF20CDA":"images/traffic/HATCHBACK02.webp","A90CA25B":"images/traffic/PARCELVAN.webp","72F17A0B":"images/traffic/PICKUP.webp","0000DFFD":"images/traffic/SUV.webp","F27F6A53":"images/traffic/4DR_SEDAN.webp","90035175":"images/traffic/4DR_SEDAN02.webp","001D1775":"images/traffic/TAXI.webp","7BC0CF17":"images/traffic/TAXI02.webp","9F4E0878":"images/traffic/HATCHBACK.webp","EAF7FC91":"images/traffic/MINIVAN.webp","A69DA174":"images/traffic/PANELVAN.webp","UG1_INTEGRA":"images/32_Acura_Integra_Type_R_UG1.webp","UG1_IMPREZA":"images/33_Subaru_Impreza_2.5_RS_UG1.webp","UG1_S2000":"images/34_Honda_S2000_AP1_UG1.webp"};
 const embedded = window.__US_EMBEDDED_CAR_IMAGES__ || null;
 const normalized = key => String(key ?? '').toUpperCase().replace(/^0X/, '').padStart(8,'0');
 function srcFor(key){const id=normalized(key),file=files[id];if(!file)return null;return embedded?.[id] ? ('data:image/webp;base64,'+embedded[id]) : file;}
@@ -1844,7 +1844,13 @@ const display=(data,save,garage,slot,fallback)=>{
  const kind=identity(data,save,garage,slot);
  return kind?MODELS[kind].name:fallback;
 };
-return {parse,bySlot,identity,isUG1,isAnyUG1,slotKey,removeSlot,cloneSlot,paired,repair,display,MODELS};
+// Resolve artwork by the verified UG1 identity record, never solely by the
+// native car hash (Impreza/WRX share it, and Integra/S2000 share the RSX hash).
+const imageKey=(data,save,garage,slot,fallbackHash)=>{
+ const kind=identity(data,save,garage,slot);
+ return kind?'UG1_'+kind:fallbackHash;
+};
+return {parse,bySlot,identity,isUG1,isAnyUG1,slotKey,removeSlot,cloneSlot,paired,repair,display,imageKey,MODELS};
 })();
 </script>
 <!-- app.js -->
@@ -1942,7 +1948,8 @@ function renderGarage(){if(!state.loaded)return;
   b.innerHTML=`<div class="carpic">${car.owned?(car.traffic?(car.traffic.id==='BUS'?'🚌':['PANELVAN','PARCELVAN','MINIVAN'].includes(car.traffic.id)?'🚐':'🚕'):'🏎️'):'◌'}</div><div class="slot">SLOT ${i.toString().padStart(2,'0')}</div><div class="model"></div><span class="tag ${tagClass}">${stateTxt}</span>`;
   b.querySelector('.model').textContent=car.owned?(car.traffic?window.USDisplayTraffic?.(car.traffic.id)||car.model:window.NFSU2ModParts.display(state.modParts,state.save,state.garage,i,car.model)):(de?'Freier Platz':'Empty slot');
   if(car.owned){
-   const art=window.NFSU2ModParts.isAnyUG1(state.modParts,state.save,state.garage,i)?null:window.USCarImages?.make(car.key,car.model,'career-card-car-image');
+   const imageKey=window.NFSU2ModParts.imageKey(state.modParts,state.save,state.garage,i,car.key);
+   const art=window.USCarImages?.make(imageKey,window.NFSU2ModParts.display(state.modParts,state.save,state.garage,i,car.model),'career-card-car-image');
    if(art){const pic=b.querySelector('.carpic');pic.classList.add('has-car-image');pic.replaceChildren(art);}
   }
   b.onclick=()=>{state.slot=i;renderGarage();};
@@ -1969,9 +1976,10 @@ function renderInspector(){const car=core.slotInfo(state.save,state.garage,state
  $('inspectorTitle').textContent=car.owned?(car.traffic?(window.USDisplayTraffic?.(car.traffic.id)||car.model):window.NFSU2ModParts.display(state.modParts,state.save,state.garage,state.slot,car.model)):
     (window.USI18N?.getLanguage?.()==='de'?'Leerer Garagenplatz':'Empty garage slot');$('slotCaption').textContent='Slot '+state.slot;
   window.NFSU2StudioRatings?.render?.(state.save,state.garage,state.slot,car);
- const carArt=car.owned&&!window.NFSU2ModParts.isAnyUG1(state.modParts,state.save,state.garage,state.slot)?window.USCarImages?.srcFor(car.key):null;
+ const imageKey=window.NFSU2ModParts.imageKey(state.modParts,state.save,state.garage,state.slot,car.key);
+ const carArt=car.owned?window.USCarImages?.srcFor(imageKey):null;
  const carStage=$('careerCarImageBox'),carImage=$('careerCarImage');
- if(carArt){carImage.src=carArt;carImage.alt=car.model;carStage.classList.remove('hidden');}
+ if(carArt){carImage.src=carArt;carImage.alt=window.NFSU2ModParts.display(state.modParts,state.save,state.garage,state.slot,car.model);carStage.classList.remove('hidden');}
  else{carStage.classList.add('hidden');carImage.removeAttribute('src');carImage.alt='';}
  $('modelHash').value='0x'+car.key;$('slotId').value='Slot '+state.slot+' / '+(state.slot>5?'GARAGE.DAT':(window.USI18N?.getLanguage?.()==='de'?'Karriere':'Career'));
  $('slotUnlocked').checked=!car.locked;
@@ -3397,7 +3405,9 @@ function renderCareerCatalog(){
    const photo=document.createElement('div');photo.className='us-career-model-image';
    const image=key&&window.USCarImages?.make(key,'','us-career-model-art');if(image){image.alt='';photo.append(image);}
    const copy=document.createElement('span');copy.className='us-career-model-label';
-   const title=document.createElement('b');title.textContent=label.split(' · ')[0];
+   const title=document.createElement('b');
+    const modModel=isMod&&key.startsWith('UG1_')?window.NFSU2ModParts.MODELS[key.slice(4)]?.name:null;
+    title.textContent=modModel||label.split(' · ')[0];
    const subtitle=document.createElement('small');subtitle.textContent=isTraffic?'TRAFFIC CAR':isMod?(de?'MOD-AUTO · BENÖTIGT SPIEL-MOD':'MOD CAR · REQUIRES GAME MOD'):(de?'STRASSENFAHRZEUG':'STREET CAR');
    copy.append(title,subtitle);button.append(glyph,copy,photo);
    button.onclick=()=>{select.value=value;renderCareerCatalog();};grid.append(button);

@@ -1,99 +1,104 @@
 # NFSU2 Studio
 
-**A browser-based save editor for Need for Speed: Underground 2.** Edit your Career and Arcade garages, customize vehicles, and experiment with performance setups without modifying the game's files.
+**A browser-based save editor for Need for Speed: Underground 2.**
 
-## 🎮 Open the editor
+Manage your Career and Arcade garages, customize vehicles, edit upgrades, and adjust performance settings directly in your browser.
 
-**[Launch NFSU2 Studio in your browser](https://xdomokun.github.io/nfsu2-studio/)**
-
-No installation required. The editor runs locally in your browser; your save files are processed on your device.
+**[Open NFSU2 Studio](https://xdomokun.github.io/nfsu2-studio/)**
 
 ## Features
 
-- **Career garage:** Manage garage slots, add or replace vehicles, edit cash and career progress, and unlock available customization parts for the selected car.
-- **Arcade garage:** Assign vehicles to all 20 slots, move or swap them via drag & drop, and fill the garage with Street or Traffic Cars.
-- **46 vehicles:** 31 Street Cars and 15 Traffic Cars, all with image previews and searchable selection.
-- **Performance editing:** Upgrade parts, adjust Dyno setups, use race presets, and apply separate experimental tuning profiles to Traffic Cars.
-- **Save-only Dyno Lab:** Controlled Traffic Car comparisons (S01–S04) in Career and Arcade.
-- **Extreme Dyno (v1.7.23):** Optional, collapsed maximum-byte experiments for ECU (nine points), Turbo (nine points), Drivetrain (seven parameters), or all 25 values together. Works on the selected Career or Arcade car and applies to all five race types, with undo.
-- **Game physics data:** Integrated vehicle baseline data extracted from a modded GLOBALB file; optionally load another GLOBALB for comparison.
-- **Save handling:** Import compatible NFSU2 save files or ZIP exports, then export the edited save with repaired checksums.
-- **Languages:** English and German.
+### Career Garage
+- Manage all 10 Career garage slots.
+- Add, replace, and copy vehicles.
+- Choose from Street Cars, Traffic Cars, and supported Underground 1 mod vehicles.
+- Edit career cash and progress.
+- Unlock customization parts for individual vehicles.
+- Preserve installed parts, Unique upgrades, and vehicle tuning when copying a car.
 
+### Arcade Garage
+- Manage all 20 Arcade vehicle slots.
+- Add, replace, clear, move, or swap vehicles.
+- Reorder cars using drag and drop.
+- Fill slots with Street Cars or Traffic Cars.
 
-## Model-aware Dyno · v1.7.25
+### Vehicle Selection & Previews
+- Browse **31 Street Cars**, **15 Traffic Cars**, and **3 Underground 1 mod vehicles**.
+- Search the vehicle catalog and select cars using image previews.
+- View vehicle images in the garage and selected-car details.
+- Display Top Speed, Acceleration, and Handling indicators.
 
-- Experimental **Model-aware Dyno** in Career and Arcade for Street Cars and Traffic Cars. Uses the built-in modified GLOBALB engine/torque curves to choose car-specific RPM focus for ECU and Turbo profiles, with five race-type suggestions.
-- **Profile Strength (0–100%)** interpolates from the current saved setup to the suggested curve. **Extra Curve Gain (0–100%)** optionally raises the positive curve points towards the saved cap of 200, preserving lower-RPM trade-offs. **100% is not +100% horsepower**.
-- Traffic Cars preserve their existing Turbo curves by default; users can explicitly opt into experimental Traffic Turbo changes. The known non-drivable suspension combinations H01, PH01 and D04 remain blocked.
-- Changes only ECU/Turbo saved bytes for the selected vehicle and race type, with a per-car Undo while bytes are unchanged. No gear, part or GLOBALB writes, and no proven per-car optimal times are claimed.
-- Baseline guidance: the community's RPM-focused dyno setups and hackch's MIT-licensed open-source car-specific Dyno research; the optimizer here is an independent heuristic, not an imported measured-best tune database.
+### Underground 1 Vehicles
+- **Acura Integra Type R**
+- **Subaru Impreza 2.5 RS**
+- **Honda S2000 (AP1)**
+- Identify UG1 variants independently of their underlying NFSU2 vehicle models.
+- Copy UG1 vehicles from an existing instance in the loaded Career save, including their associated mod parts and vehicle settings.
 
-## Extreme Dyno experiments · v1.7.23
+### Performance & Dyno
+- Edit performance upgrades and Dyno configurations.
+- Access tuning configurations for the five race types.
+- Use car-specific **Model-aware Dyno** profiles.
+- Adjust **Profile Strength** and **Extra Curve Gain**.
+- Edit ECU, Turbo, and Drivetrain settings with **Extreme Dyno** presets.
+- Apply Traffic Car tuning profiles, including B03, P01, and S01–S04.
+- Undo supported Dyno and profile changes.
+- Use integrated vehicle baseline data from GLOBALB, with support for loading an additional GLOBALB file.
 
-Open the selected car's **Extreme Dyno · Save-only Experiment** panel in Career or Arcade. This panel is also available beneath the simplified Traffic Car presets. Choose one experiment:
+### Save Management
+- Import compatible NFSU2 save files and ZIP archives.
+- Export modified save archives.
+- Automatically update Career save checksums, garage fingerprints, and `MODPARTS.DAT` save linkage.
+- Keep the original uploaded files unchanged.
 
-- **ECU MAX:** All nine ECU bytes set to `200` for each of the five race types.
-- **TURBO MAX:** All nine Turbo bytes set to `200` for each of the five race types.
-- **DRIVETRAIN MAX:** Final drive and six gear control bytes set to `200` for each race type.
-- **ALL 25 MAX:** All 25 of the above control bytes set to `200` for each race type.
+### Interface
+- English and German language support.
+- Image-based vehicle selection and garage previews.
+- Browser-based workflow with no installation or build step.
 
-`100` is neutral, while `200` is the highest *useful saved value* in this format; this is **not guaranteed +100% engine power, speed or grip**. NFSU2 may clamp or redistribute curve values after loading. Extreme gearing may produce broken handling or non-drivable cars. There is no in-game verification yet. Back up the original save, test one setting at a time in single-player, and use **Undo Extreme Dyno** before making other edits. The operation writes only the selected vehicle's five saved Dyno setups; no other upgrades, car IDs, GLOBALB physics, or live game memory are edited.
+## What's New Since v1.7.25
 
-## Traffic Car tests · v1.7.22
+### v1.7.26 — UG1 Subaru & MODPARTS Support
+- Added `MODPARTS.DAT` reading and integration.
+- Added separate recognition of the **Subaru Impreza 2.5 RS (UG1)** and the original **Subaru Impreza WRX (UG2)**.
+- Added Career cloning of the UG1 Subaru using an existing vehicle as the source.
+- Included associated mod-part records, installed upgrades, and tuning data when copying.
+- Added automatic `MODPARTS.DAT` fingerprint synchronization during save export.
+- Removed the incorrect standalone UG1 Subaru vehicle identifier from the selection.
 
-Open a Traffic Car in **Career** or **Arcade**, expand **Save-only Power Tests**, and apply **one** profile to a backup save:
+### v1.7.27 — Expanded Underground 1 Vehicle Support
+- Added mod-data-based recognition of all three UG1 vehicles:
+  - Acura Integra Type R
+  - Subaru Impreza 2.5 RS
+  - Honda S2000 (AP1)
+- Expanded Career vehicle cloning to the **Acura Integra** and **Honda S2000**.
+- Added per-slot copying and reassignment of associated `MODPARTS.DAT` records.
+- Preserved existing upgrades, Unique parts, Dyno setups, and other vehicle settings during cloning.
+- Removed the incorrect standalone Honda S2000 vehicle identifier from the selection.
 
-| Profile | Saved change | Purpose |
-| --- | --- | --- |
-| S01 | B03 + wider ECU curve only | Check ECU contribution |
-| S02 | B03 + wider Turbo curve only | Check Turbo contribution |
-| S03 | P01 + longer final-drive value 105 | Compare top speed |
-| S04 | P01 + shorter final-drive value 125 | Compare acceleration |
+### v1.7.28 — Underground 1 Vehicle Images
+- Added dedicated in-game images for all three UG1 vehicles.
+- Standardized the new images to **1200 × 600 px WebP** for a consistent gallery appearance.
+- Added UG1 thumbnails to the vehicle selection.
+- Added the correct UG1 images to Career garage slots and vehicle detail previews.
+- Linked previews to each vehicle's mod identity, keeping UG1 models visually separate from their original NFSU2 counterparts.
+- Retained all 46 existing Street and Traffic Car images.
 
-These are **unverified in-game**; changes are limited to stored Dyno configurations for the selected vehicle (five race types). No live acceleration assist, engine RPM-limit increase, extra sixth gear, direct tire grip change or GlobalB patch is claimed or performed. The old B03 and P01 byte configurations are unchanged. H01, PH01 and D04 remain disabled after reported failures. Use **Undo Last Profile** before further editing, keep backups, and evaluate actual drivability first.
+## Getting Started
 
-## Getting started
+1. **[Launch NFSU2 Studio](https://xdomokun.github.io/nfsu2-studio/)**.
+2. Import your NFSU2 save file or ZIP archive.
+3. Select **Career** or **Arcade**.
+4. Edit your garage, vehicles, upgrades, or tuning settings.
+5. Export the updated save archive.
 
-1. **[Open NFSU2 Studio](https://xdomokun.github.io/nfsu2-studio/)**.
-2. Load a compatible save file or a ZIP export from [nfsu2.xyz](https://nfsu2.xyz/).
-3. Choose **Arcade** or **Career** and make your changes.
-4. Export your edited save and import it back into your game workflow.
-
-**Always back up your original save before editing.** Some experimental Traffic Car tuning and newly generated garage configurations may not behave as expected in-game.
-
-## Performance indicators
-
-The Top Speed, Acceleration and Handling bars are **estimates** based on savegame upgrades, tuning and available vehicle baseline data. They are inspired by the game's interface, but **do not reproduce the game's verified internal rating formula**. Higher bars do not guarantee higher real-world in-game performance.
-
-## Project structure
+## Project Structure
 
 ```text
 nfsu2-studio/
-├── index.html       # Complete editor: HTML, CSS and JavaScript
-├── images/          # Street and Traffic Car previews
+├── index.html       # Complete HTML, CSS, and JavaScript editor
+├── images/          # Street, Traffic, and UG1 vehicle images
 └── README.md
 ```
 
-The editor needs no build step. For GitHub Pages, place `index.html` and `images/` at the site root.
-
-## Disclaimer
-
-NFSU2 Studio is an unofficial fan project and is not affiliated with or endorsed by Electronic Arts or EA Black Box. *Need for Speed* and related assets belong to their respective owners. Vehicle artwork and third-party components may have separate rights; no open-source license is implied for them.
-
-
-## v1.7.25 — Underground 1 Mod Cars (experimental)
-
-Three additional *mod-dependent* identities are now recognized and selectable in both Career and Arcade:
-
-| Model | In-game type name | bStringHash |
-| --- | --- | --- |
-| Honda S2000 (AP1) | `S2000` | `03A506B4` |
-| Acura Integra Type R | `INTEGRA` | `C322F889` |
-| Subaru Impreza 2.5 RS | `IMPREZA` | `C08C8757` |
-
-The names are calculated with NFSU2's native seed-`0xFFFFFFFF`, multiplier-33 type hash. They are **not** replacement IDs for the stock `RSX` or `IMPREZAWRX` models. These three cars must be supported by the game build or the mod installed; editing a save cannot add the missing 3D assets or physics. This mod-specific mapping is not yet validated against your own mod's saved car records.
-
-The editor prefers saved records of the same model when inserting into a different slot. In their absence it uses a generated stock donor, which is **experimental** and may not look or drive correctly in-game. Always keep an untouched backup.
-
-No vehicle images or physics baselines for these three additional cars are bundled yet; existing 46 images and GlobalB data are unchanged.
+To publish with GitHub Pages, place `index.html`, `images/`, and `README.md` in your repository's published directory.
