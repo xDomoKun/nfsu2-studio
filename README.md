@@ -1,43 +1,109 @@
-# NFSMW Studio
+# NFSU2 Studio
 
-**Version 1.0.0 — Initial Release**
+**A browser-based save editor for Need for Speed: Underground 2.**
 
-NFSMW Studio is a free, browser-based savegame editor for **Need for Speed: Most Wanted (2005)**. Inspired by the Rockport Police Department's in-game database, it lets you manage your career, customize vehicle performance and edit pursuit statistics through a retro police terminal interface.
+Manage your Career and Arcade garages, customize vehicles, edit upgrades, and adjust performance settings directly in your browser.
 
-No installation, account or server required. All savegame processing takes place locally in your browser.
+**[Open NFSU2 Studio](https://xdomokun.github.io/nfsu2-studio/)**
 
 ## Features
 
-- **Profile:** Edit your profile name and cash balance.
-- **Blacklist:** View your current rank and recorded bounty.
-- **Garage & My Cars:** Browse saved vehicles and change your active career car.
-- **Performance:** Edit supported performance upgrades and install Junkman parts.
-- **Pursuit statistics:** Modify vehicle heat levels, bounty, arrests and escapes.
-- **Reward markers:** Manage supported bonus and Junkman markers.
-- **Savegame protection:** Back up your original file, reset changes and automatically recalculate checksums when exporting.
-- **Police terminal interface:** Black and green styling inspired by the original game's police database.
+### Career Garage
+- Manage all 10 Career garage slots.
+- Add, replace, and copy vehicles.
+- Choose from Street Cars, Traffic Cars, and supported Underground 1 mod vehicles.
+- Edit career cash and progress.
+- Unlock customization parts for individual vehicles.
+- Preserve installed parts, Unique upgrades, and vehicle tuning when copying a car.
+
+### Arcade Garage
+- Manage all 20 Arcade vehicle slots.
+- Add, replace, clear, move, or swap vehicles.
+- Reorder cars using drag and drop.
+- Fill slots with Street Cars or Traffic Cars.
+
+### Vehicle Selection & Previews
+- Browse **31 Street Cars**, **15 Traffic Cars**, and **3 Underground 1 mod vehicles**.
+- Search the vehicle catalog and select cars using image previews.
+- View vehicle images in the garage and selected-car details.
+- Display Top Speed, Acceleration, and Handling indicators.
+
+### Underground 1 Vehicles
+- **Acura Integra Type R**
+- **Subaru Impreza 2.5 RS**
+- **Honda S2000 (AP1)**
+- Identify UG1 variants independently of their underlying NFSU2 vehicle models.
+- Copy UG1 vehicles from an existing instance in the loaded Career save, including their associated mod parts and vehicle settings.
+
+### Performance & Dyno
+- Edit performance upgrades and Dyno configurations.
+- Access tuning configurations for the five race types.
+- Use car-specific **Model-aware Dyno** profiles.
+- Adjust **Profile Strength** and **Extra Curve Gain**.
+- Edit ECU, Turbo, and Drivetrain settings with **Extreme Dyno** presets.
+- Apply Traffic Car tuning profiles, including B03, P01, and S01–S04.
+- Undo supported Dyno and profile changes.
+- Use integrated vehicle baseline data from GLOBALB, with support for loading an additional GLOBALB file.
+
+### Save Management
+- Import compatible NFSU2 save files and ZIP archives.
+- Export modified save archives.
+- Automatically update Career save checksums, garage fingerprints, and `MODPARTS.DAT` save linkage.
+- Keep the original uploaded files unchanged.
+
+### Interface
+- English and German language support.
+- Image-based vehicle selection and garage previews.
+- Browser-based workflow with no installation or build step.
+
+## What's New Since v1.7.25
+
+### v1.7.26 — UG1 Subaru & MODPARTS Support
+- Added `MODPARTS.DAT` reading and integration.
+- Added separate recognition of the **Subaru Impreza 2.5 RS (UG1)** and the original **Subaru Impreza WRX (UG2)**.
+- Added Career cloning of the UG1 Subaru using an existing vehicle as the source.
+- Included associated mod-part records, installed upgrades, and tuning data when copying.
+- Added automatic `MODPARTS.DAT` fingerprint synchronization during save export.
+- Removed the incorrect standalone UG1 Subaru vehicle identifier from the selection.
+
+### v1.7.27 — Expanded Underground 1 Vehicle Support
+- Added mod-data-based recognition of all three UG1 vehicles:
+  - Acura Integra Type R
+  - Subaru Impreza 2.5 RS
+  - Honda S2000 (AP1)
+- Expanded Career vehicle cloning to the **Acura Integra** and **Honda S2000**.
+- Added per-slot copying and reassignment of associated `MODPARTS.DAT` records.
+- Preserved existing upgrades, Unique parts, Dyno setups, and other vehicle settings during cloning.
+- Removed the incorrect standalone Honda S2000 vehicle identifier from the selection.
+
+### v1.7.28 — Underground 1 Vehicle Images
+- Added dedicated in-game images for all three UG1 vehicles.
+- Standardized the new images to **1200 × 600 px WebP** for a consistent gallery appearance.
+- Added UG1 thumbnails to the vehicle selection.
+- Added the correct UG1 images to Career garage slots and vehicle detail previews.
+- Linked previews to each vehicle's mod identity, keeping UG1 models visually separate from their original NFSU2 counterparts.
+- Retained all 46 existing Street and Traffic Car images.
+
+### v1.7.29 — Unified UG1 Vehicle Image Framing
+- Adjusted the crop, positioning, and scale of the Acura Integra Type R, Subaru Impreza 2.5 RS, and Honda S2000 pictures.
+- Matched the dark framing and gallery proportions of the existing vehicle images.
+- Kept the cars' original appearance and all existing vehicle images unchanged.
 
 ## Getting Started
 
-1. Open NFSMW Studio through GitHub Pages or launch `index.html` in your browser.
-2. Close the game and locate your savegame, usually at `Documents/NFS Most Wanted/<Profile>/<Profile>`.
-3. Make a backup and import the savegame into the editor.
-4. Make and apply your changes, then export the edited savegame.
-5. Replace the original savegame with the exported file and launch the game.
+1. **[Launch NFSU2 Studio](https://xdomokun.github.io/nfsu2-studio/)**.
+2. Import your NFSU2 save file or ZIP archive.
+3. Select **Career** or **Arcade**.
+4. Edit your garage, vehicles, upgrades, or tuning settings.
+5. Export the updated save archive.
 
-If you rename your profile, you may also need to rename its save folder and file accordingly.
+## Project Structure
 
-## Compatibility
+```text
+nfsu2-studio/
+├── index.html       # Complete HTML, CSS, and JavaScript editor
+├── images/          # Street, Traffic, and UG1 vehicle images
+└── README.md
+```
 
-- Need for Speed: Most Wanted (2005), PC version 1.3.
-- Valid MC02 savegames with a file size of 63,596 bytes.
-- Modern web browsers; no additional dependencies required.
-
-Console versions, Most Wanted (2012) and unsupported modified save formats are not supported. The current release does not support adding or removing cars, editing visual customization or changing story progression. Import and export have been tested with a real PC savegame, but in-game validation is still pending. **Always keep a backup of your original savegame.**
-
-## Credits & License
-
-- Savegame format research: [sprintstate/nfs-mw-save-editor](https://github.com/sprintstate/nfs-mw-save-editor)
-- Interface inspiration: [x07x08/nfsmw-save-editor](https://github.com/x07x08/nfsmw-save-editor)
-
-NFSMW Studio is released under the GNU General Public License v3.0. This is an unofficial fan-made project and is not affiliated with Electronic Arts. All trademarks belong to their respective owners.
+To publish with GitHub Pages, place `index.html`, `images/`, and `README.md` in your repository's published directory.
