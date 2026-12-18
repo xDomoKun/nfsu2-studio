@@ -309,8 +309,7 @@ body{font-family:Arial,'Helvetica Neue',sans-serif;font-size:13px;color:var(--te
 @media(max-width:540px){.traffic-preset-options{grid-template-columns:1fr}.traffic-preset-option{min-height:105px}.traffic-preset-bottom,.traffic-shop-notice{flex-direction:column;align-items:stretch}.traffic-preset-top{gap:8px}}
 @media(prefers-reduced-motion:reduce){.traffic-preset-option{transition:none}.traffic-preset-option:hover{transform:none}}
 
-/* v1.7.9: No Appearance / Body Shop section or navigation for Traffic Cars.
- * Normal cars keep the complete shop, including appearance editing. */
+/* Traffic Cars use their dedicated performance profile interface. */
 #page-overview[data-tuning-mode="traffic"] [data-career-tab="shop"],
 #page-overview[data-tuning-mode="traffic"] #us17-shop{display:none!important}
 #page-overview[data-tuning-mode="traffic"] .us17-tabs{grid-template-columns:minmax(0,1fr)}
@@ -448,12 +447,12 @@ body{font-family:Arial,'Helvetica Neue',sans-serif;font-size:13px;color:var(--te
 #page-overview .vehicle .carpic{height:86px;background:transparent;border-radius:2px;margin:0 0 7px}
 #page-overview .vehicle .tag{border-radius:2px;background:#263930;color:#bde879;padding:4px 6px;font-size:9px}
 #page-overview .vehicle .tag.empty{background:#29302e;color:#aab3ad}#page-overview .vehicle .tag.locked{background:#453823;color:#e9b87c}
-.us17-slot-card,.us17-quick,.us17-bodyshop{margin:16px 0;background:linear-gradient(150deg,#222a27,#171d1b);border:1px solid #55645d;border-radius:4px;padding:17px}
+.us17-slot-card,.us17-quick{margin:16px 0;background:linear-gradient(150deg,#222a27,#171d1b);border:1px solid #55645d;border-radius:4px;padding:17px}
 .us17-slot-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;gap:10px;color:#aab8ad;font-size:11px;font-weight:800;letter-spacing:1.2px}
 .us17-slot-title strong{color:var(--us17-green);font-size:16px;letter-spacing:0}
 .us17-slot-tools{display:grid;grid-template-columns:auto minmax(200px,1fr) auto;align-items:center;gap:12px}
-.us17-slot-tools label,.us17-bodyfilters label{color:#a9b7ac;font-size:11px;font-weight:900}
-.us17-slot-tools select,.us17-bodyfilters select,.us17-bodyfilters input{min-width:0;width:100%;background:#171e1b;border:1px solid #697a6f;padding:11px;color:#fff;border-radius:3px}
+.us17-slot-tools label{color:#a9b7ac;font-size:11px;font-weight:900}
+.us17-slot-tools select{min-width:0;width:100%;background:#171e1b;border:1px solid #697a6f;padding:11px;color:#fff;border-radius:3px}
 .us17-fine{font-size:11px;line-height:1.65;color:#9fab9f;margin:11px 0 0}
 #us17-edit .split{grid-template-columns:minmax(0,1.2fr) minmax(270px,.8fr);gap:12px}
 #us17-edit .card,#us17-shop .card,#us17-tune .card{background:#1d2522;border:1px solid #4d5d55;border-radius:4px}
@@ -464,19 +463,13 @@ body{font-family:Arial,'Helvetica Neue',sans-serif;font-size:13px;color:var(--te
 .us17-quick{display:flex;justify-content:space-between;gap:20px;align-items:center}.us17-quick p{font-size:11px;color:#acbaac;max-width:650px;margin:5px 0 0}.us17-quick strong{font-weight:900;color:#f3f7ef}
 #us17-shop #careerShop{display:block;visibility:visible;border-radius:3px}#us17-shop #careerShop summary{display:none}
 #us17-shop #careerShop.hidden{display:none}
-.us17-bodyhead{display:flex;justify-content:space-between;gap:12px;align-items:start}.us17-bodyhead h3{font-style:italic;font-size:20px;margin:0;color:#fff}.us17-bodyhead p{font-size:12px;color:#a7b4a6;margin:5px 0 12px}
-.us17-pill{border:1px solid #a6d85f;color:#bce37b;padding:5px;font-size:10px;font-weight:800;white-space:nowrap}
-.us17-bodyfilters{display:grid;grid-template-columns:155px minmax(120px,1fr) minmax(130px,1fr) auto;align-items:center;gap:12px;margin-top:14px}
-.us17-bodyfilters:first-of-type{grid-template-columns:155px minmax(170px,1fr) 135px auto}
-.us17-bodyfilters label{max-width:160px}
-.us17-bodyfilters button{white-space:nowrap}
 #us17-shop .us17-uniques{margin-top:14px}
 #page-overview .hidden{display:none!important}
 #page-overview .btn{border-radius:4px!important}
 #page-overview .section{display:block}
 @media(max-width:1160px){#page-overview .garage{grid-template-columns:repeat(3,minmax(0,1fr))}.us17-tab{font-size:11px}}
-@media(max-width:760px){.us17-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.us17-headline,.us17-view-heading{display:block}.us17-slot-tools{grid-template-columns:1fr}.us17-bodyfilters,.us17-bodyfilters:first-of-type{grid-template-columns:1fr 1fr}.us17-bodyfilters label{max-width:none}}
-@media(max-width:480px){#page-overview .garage{grid-template-columns:repeat(2,minmax(0,1fr))}.us17-bodyfilters,.us17-bodyfilters:first-of-type{grid-template-columns:1fr}.us17-quick{display:block}.us17-quick button{margin-top:12px;width:100%}}
+@media(max-width:760px){.us17-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.us17-headline,.us17-view-heading{display:block}.us17-slot-tools{grid-template-columns:1fr}}
+@media(max-width:480px){#page-overview .garage{grid-template-columns:repeat(2,minmax(0,1fr))}.us17-quick{display:block}.us17-quick button{margin-top:12px;width:100%}}
 
 .us17-banner-right{display:flex;flex-direction:column;align-items:flex-end;gap:5px}.us17-banner-right strong{font-size:13px;color:#e8f4de;letter-spacing:.1px}.us17-banner-right span{font-size:10px;color:#a8b9a8}
 
@@ -501,26 +494,18 @@ body{font-family:Arial,'Helvetica Neue',sans-serif;font-size:13px;color:var(--te
 #us17-edit .career-car-image-box{grid-column:2;grid-row:1 / span 4;max-height:155px}
 #us17-edit .us17-edit-inspector>.toggle-row{grid-column:1;margin:0}
 #us17-edit .us17-technical{grid-column:1;max-width:370px;color:#9cad9e;font-size:11px}
-.us17-technical summary,.us17-code-details summary{cursor:pointer;font-weight:800;color:#a5be9e;font-size:11px}
+.us17-technical summary{cursor:pointer;font-weight:800;color:#a5be9e;font-size:11px}
 #us17-shop .us17-quick{margin:12px 0 18px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;padding:14px 17px}
 #us17-shop .us17-quick strong{font-size:13px}
 #us17-shop .us17-quick .btn{font-size:12px}
 #us17-shop #careerShop{margin-bottom:18px}
-#us17-shop .us17-bodyshop{margin-top:23px}
-#us17-shop .us17-bodyfilters{display:flex;gap:12px;flex-wrap:wrap}
-#us17-shop .us17-bodyfilters>select{flex:1 1 230px}
-#us17-shop .us17-bodyfilters>label{flex:0 0 175px;align-self:center}
-#us17-shop .us17-bodyfilters>button{flex:0 0 auto}
-.us17-code-details{margin-top:13px;border-top:1px solid var(--us17-line);padding-top:9px}
-.us17-code-fields{display:grid;grid-template-columns:110px minmax(150px,1fr) auto;gap:10px;align-items:center;padding-top:11px}
-.us17-code-fields input{min-width:0;background:#171e1b;color:#fff;border:1px solid #66756b;border-radius:3px;padding:9px}
 #careerManualDetails{display:block!important;margin-top:15px}
 #careerManualDetails .us17-manual-head{margin:0 0 15px;font-size:18px;color:#ebf4e9}
 #page-overview .us17-banner{margin-bottom:12px;padding-bottom:13px}
 #page-overview .us17-banner-title{font-size:36px}
 #page-overview .us17-quick p{max-width:700px}
 @media(max-width:850px){#us17-shop .us17-quick{grid-template-columns:1fr 1fr}#us17-shop .us17-quick>div{grid-column:1/-1}}
-@media(max-width:680px){#us17-edit .us17-edit-inspector{grid-template-columns:1fr}#us17-edit .career-car-image-box{grid-column:1;grid-row:auto;max-height:160px}#us17-shop .us17-bodyfilters>label{flex:1 1 100%}.us17-code-fields{grid-template-columns:1fr}}
+@media(max-width:680px){#us17-edit .us17-edit-inspector{grid-template-columns:1fr}#us17-edit .career-car-image-box{grid-column:1;grid-row:auto;max-height:160px}#us17-shop }
 /* Compact always-open profile – keeps progress editable without wasted columns. */
 #us17ProfileInner #stats>.split{display:block;}
 #us17ProfileInner #stats>.split>.card.panel{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(270px,.85fr);grid-template-rows:auto auto auto;column-gap:22px;row-gap:6px;padding:15px 17px;}
@@ -662,11 +647,19 @@ body{font-family:Arial,'Helvetica Neue',sans-serif;font-size:13px;color:var(--te
 #us17-edit .us17-edit-inspector:has(>.career-car-image-box.hidden){grid-template-columns:1fr!important}
 #shopUniques{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:7px;margin:0 0 8px}
 #shopUniqueTitle{margin:17px 0 10px;padding-top:14px;border-top:1px solid #5b695e}
-.shop-unique-readonly{display:flex;align-items:center;justify-content:space-between;gap:9px;
- font-size:11px;padding:9px 11px;border:1px solid #526052;background:#202b25;color:#afbcaf;border-radius:4px}
-.shop-unique-readonly strong{color:#8c978d;font-weight:700;font-size:10px}
-.shop-unique-readonly.is-installed{border-color:#7a995f;color:#e0f5c7;background:#2b3a29}
-.shop-unique-readonly.is-installed strong{color:#c8eb91}
+.shop-unique-toggle{appearance:none;-webkit-appearance:none;display:flex;align-items:center;justify-content:space-between;
+  gap:9px;min-height:44px;width:100%;text-align:left;font-family:inherit;font-weight:700;font-size:11px;line-height:1.35;
+  padding:10px 11px;border:1px solid #526052;border-radius:4px;background:#202b25;
+  color:#b5c3b4;cursor:pointer;transition:background .15s ease,border-color .15s ease,box-shadow .15s ease}
+.shop-unique-toggle:hover{border-color:#adc68e;background:#29362c}
+.shop-unique-toggle:focus-visible{outline:2px solid #c9fa79;outline-offset:2px}
+.shop-unique-toggle .unique-state{display:flex;align-items:center;gap:5px;font-weight:800;font-size:10px;white-space:nowrap;color:#90a092}
+.shop-unique-toggle .unique-indicator{display:inline-flex;align-items:center;justify-content:center;flex:none;
+  width:16px;height:16px;border:1px solid #728271;border-radius:3px;font-size:12px}
+.shop-unique-toggle.is-installed{border-color:#96b875;color:#e4f6cd;background:#2c3d2c}
+.shop-unique-toggle.is-installed .unique-state{color:#d0f09f}
+.shop-unique-toggle.is-installed .unique-indicator{border-color:#c3e89b;background:#b9e687;color:#193024}
+.shop-unique-toggle:disabled{opacity:.5;cursor:not-allowed}
 .mc-tune-panel.traffic-mode #autoArcade,
 .mc-tune-panel.traffic-mode>details.us-manual{display:none!important}
 #arcadeTrafficPresetPanel:not(.hidden){display:block!important;margin-top:10px}
@@ -831,7 +824,7 @@ body{font-family:Arial,'Helvetica Neue',sans-serif;font-size:13px;color:var(--te
 </head>
 <body>
 <div class="app">
-<aside class="sidebar"><div class="brand"><div class="logo"><span>N<span class="logo-slash">/</span>2</span></div><div class="brandcopy"><b>NFSU2<span>STUDIO</span></b><small>SAVE EDITOR · v1.7.29</small></div></div><div class="nav"><button class="active" data-page="mycars" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M4.1 10.4c2.7-.3 4.8.5 6 2.7M19.9 10.4c-2.7-.3-4.8.5-6 2.7M12 14.5V20.5"/></svg></span><span>ARCADE</span></button><button class="" data-page="overview" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V3m0 2c3.1-2.1 5.1 2 8.2 0 2.6-1.6 4.3-.3 6.8-.9v12c-2.5.6-4.2-.8-6.8.9-3.1 2-5.1-2.1-8.2 0"/><path d="M9 4.9v4.1h4V5.2m3.2-.2v4.1h3.6M5 13h4v4.2m4-8.2v4.2h4"/></svg></span><span>CAREER</span></button></div></aside>
+<aside class="sidebar"><div class="brand"><div class="logo"><span>N<span class="logo-slash">/</span>2</span></div><div class="brandcopy"><b>NFSU2<span>STUDIO</span></b><small>SAVE EDITOR · v1.7.30</small></div></div><div class="nav"><button class="active" data-page="mycars" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M4.1 10.4c2.7-.3 4.8.5 6 2.7M19.9 10.4c-2.7-.3-4.8.5-6 2.7M12 14.5V20.5"/></svg></span><span>ARCADE</span></button><button class="" data-page="overview" type="button"><span class="symbol"><svg class="nfs-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V3m0 2c3.1-2.1 5.1 2 8.2 0 2.6-1.6 4.3-.3 6.8-.9v12c-2.5.6-4.2-.8-6.8.9-3.1 2-5.1-2.1-8.2 0"/><path d="M9 4.9v4.1h4V5.2m3.2-.2v4.1h3.6M5 13h4v4.2m4-8.2v4.2h4"/></svg></span><span>CAREER</span></button></div></aside>
 <main class="main">
 <header class="top"><div><div class="eyebrow" style="">NFS UNDERGROUND 2 / SAVE EDITOR</div><h1 id="title">Arcade</h1><p class="subtitle" id="subtitle">Arcade · 20 Plätze</p></div><div class="top-actions"><div aria-label="Language / Sprache" class="language-switch" role="group"><button aria-pressed="true" class="lang-btn active" data-lang="en" type="button">EN</button><span aria-hidden="true" class="language-divider"></span><button aria-pressed="false" class="lang-btn" data-lang="de" type="button">DE</button></div><button class="btn" id="openTop"><svg aria-hidden="true" class="nfs-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 16V3m0 0L7 8m5-5 5 5M4 15v5h16v-5"></path></svg><span>LADEN</span></button><button class="btn primary" disabled="" id="saveTop"><svg aria-hidden="true" class="nfs-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 17v4h16v-4"></path></svg><span>SPEICHERN</span></button></div></header>
 <div class="message hidden" id="message" role="status"></div>
@@ -929,10 +922,7 @@ body{font-family:Arial,'Helvetica Neue',sans-serif;font-size:13px;color:var(--te
 <div class="ct-actions"><button class="btn primary" id="ctSkyline">SKYLINE PERFORMANCE</button><button class="btn primary" id="ctStage3">STAGE 3 + UNIQUES</button><button class="btn" id="ctUniques">9 UNIQUES</button></div>
 <div class="ct-donor"><label><span id="ctDonorLabel">TRANSFER FROM EXISTING CAR</span><select id="ctDonor"></select></label><button class="btn" id="ctCopyDonor">COPY PERFORMANCE</button></div>
 <details class="ct-details"><summary id="ctDetailsLabel">PERFORMANCE CATEGORIES</summary><div class="ct-categories" id="ctCategories"></div></details>
-<div class="micro" id="ctTuningHint">Identity, body and career ownership are preserved. Test changes in-game; game handling may cap or ignore certain traffic upgrades.</div></details><div class="card panel us17-uniques"><h3>Outrun-Upgrades</h3><div class="tuning" id="uniqueGrid"></div><div class="sep"></div></div><div class="us17-bodyshop card panel"><div class="us17-bodyhead"><div><h3>BODY SHOP (EXPERIMENTAL)</h3><p>Manage saved appearance parts. For named body kits and rims, a compatible parts catalogue is required.</p></div><span class="us17-pill">CUSTOM PARTS</span></div>
-<div class="us17-bodyfilters"><label for="us17VisualIndex">APPEARANCE SLOT</label><select id="us17VisualIndex"></select></div>
-<div class="us17-bodyfilters"><label for="us17VisualDonor">COPY APPEARANCE FROM</label><select id="us17VisualDonor"></select><button class="btn" id="us17VisualCopy" type="button">COPY PART</button><button class="btn" disabled="" id="us17VisualUndo" type="button">UNDO</button></div>
-<p class="us17-fine">Part codes are model-specific. Unknown combinations may not appear correctly in the game.</p><details class="us17-code-details"><summary>Advanced: enter a part code</summary><div class="us17-code-fields"><label for="us17VisualHash">PART CODE</label><input id="us17VisualHash" maxlength="8" placeholder="00000000" spellcheck="false"/><button class="btn primary" id="us17VisualApply" type="button">APPLY PART</button></div></details></div></div><div class="us17-view" data-us17-view="tune" id="us17-tune"><div class="us17-view-heading"><h2 id="us17TuneHeading">ACCELERATION &amp; TOP SPEED</h2></div><div class="card panel" id="dynoCard">
+<div class="micro" id="ctTuningHint">Identity, body and career ownership are preserved. Test changes in-game; game handling may cap or ignore certain traffic upgrades.</div></details><div class="card panel us17-uniques"><h3>Outrun-Upgrades</h3><div class="tuning" id="uniqueGrid"></div><div class="sep"></div></div></div><div class="us17-view" data-us17-view="tune" id="us17-tune"><div class="us17-view-heading"><h2 id="us17TuneHeading">ACCELERATION &amp; TOP SPEED</h2></div><div class="card panel" id="dynoCard">
 <h3 id="us17DynoHeading">DYNO TUNING</h3>
 <p class="micro" id="us17DynoDescription">Original Dyno values, not freely adjustable horsepower or top speed.</p>
 <div class="info warning hidden" id="dynoUnavail">Dyno-Werte werden gespeichert. Die Wirkung auf Traffic Cars muss noch im Spiel getestet werden.</div>
@@ -1275,7 +1265,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 
 </script><!-- car-images.js -->
 <script>
-/* NFSU2 Studio v1.7.29: bundled regular, traffic and UG1-mod artwork supplied by user.
+/* NFSU2 Studio v1.7.30: bundled regular, traffic and UG1-mod artwork supplied by user.
    Regular cars keyed by base hash, UG1 cars by distinct MODPARTS identity; traffic art uses verified original IDs.
    No network requests. Standalone HTML gets embedded data while ZIP uses images/.
 */
@@ -2767,7 +2757,7 @@ window.USCareerTuningUI={render};render();})();
  $('shopSub').textContent=t('Install saved upgrade packages by category. No in-game shop unlock or horsepower prediction.',
  'Gespeicherte Tuningpakete je Kategorie. Keine Freischaltung des Ingame-Shops oder Leistungsprognose.');
  $('shopRestore').textContent=t('RESTORE SHOP ENTRY','SHOP-STARTSTAND WIEDERHERSTELLEN');
-  $('shopUniqueTitle').textContent=t('UNIQUE UPGRADES · STATUS','UNIQUE-UPGRADES · STATUS');
+  $('shopUniqueTitle').textContent=t('OUTRUN UNIQUE UPGRADES · INDIVIDUAL','OUTRUN UNIQUE-UPGRADES · EINZELN');
  hint.textContent=r.traffic?t('TRAFFIC EXPERIMENT: package bars are not real HP values. Keep a working K01 backup; Stage recipes can reduce performance.',
  'TRAFFIC-EXPERIMENT: Die Stufen sind keine echten PS-Werte. K01-Backup behalten; Pakete können Leistung verringern.'):
  t('Saved part flags only. Real handling depends on the game and installed vehicle data.',
@@ -2795,12 +2785,28 @@ window.USCareerTuningUI={render};render();})();
  }
  const unique=$('shopUniques');unique.replaceChildren();
  A.UNIQUE_NAMES.forEach((name,i)=>{
-   const label=document.createElement('span');label.className='shop-unique-readonly'+(r.unique[i]?' is-installed':'');
-   const title=document.createElement('span');title.textContent=(lang()==='de'?A.GROUPS[i].de:name);
-   const state=document.createElement('strong');state.textContent=r.unique[i]?'✓ '+t('Installed','Installiert'):'—';
-   label.append(title,state);unique.append(label);
+   const active=!!r.unique[i],titleText=lang()==='de'?A.GROUPS[i].de:name;
+   const button=document.createElement('button');
+   button.type='button';button.className='shop-unique-toggle'+(active?' is-installed':'');
+   button.setAttribute('aria-pressed',String(active));
+   button.setAttribute('aria-label',titleText+' · '+(active?t('Installed','Installiert'):t('Not installed','Nicht installiert')));
+   const title=document.createElement('span');title.textContent=titleText;
+   const state=document.createElement('span');state.className='unique-state';
+   const indicator=document.createElement('span');indicator.className='unique-indicator';indicator.setAttribute('aria-hidden','true');indicator.textContent=active?'✓':'';
+   const stateText=document.createElement('span');stateText.textContent=active?t('Installed','Installiert'):t('Off','Aus');
+   state.append(indicator,stateText);button.append(title,state);
+   button.onclick=()=>{
+     const current=ctx();if(!current?.loaded)return;
+     const slot=current.slot||1;
+     try{
+       A.applyUnique(current.save,current.garage,slot,i,!active);
+       window.UndergroundLabHost?.changed(titleText+' · '+(!active?t('Installed','Installiert'):t('Removed','Entfernt')));
+       render();
+     }catch(e){window.UndergroundLabHost?.message(e.message,true);render();}
+   };
+   unique.append(button);
  });
- // Unique status appears directly after the Tires row in its original section.
+ // Each Unique upgrade writes only its own four-byte value.
  }
  $('shopRestore').onclick=()=>{const c=ctx(),n=c?.slot||1;if(!c?.loaded)return;
  const snap=snapshots.get(n);if(!snap)return;
@@ -3318,7 +3324,7 @@ window.addEventListener('underground-language-change',()=>{renderMode('career');
 (()=>{'use strict';
 const S=window.NFSU2,M=window.UndergroundMyCars,L=window.UndergroundCareerLab,T=window.UndergroundCareerTuning,A=window.USCareerShop;
 const host=window.UndergroundLabHost,$=id=>document.getElementById(id);
-let tab='shop',undoVisual=null,importIdentity=null,lastSelection=null,visualDonorCtx=null,lastTuningCar=null;
+let tab='shop',importIdentity=null,lastSelection=null,lastTuningCar=null;
 const lang=()=>window.USI18N?.getLanguage?.()||'en';
 const tr=(en,de)=>lang()==='de'?de:en;
 const h=()=>host.get();
@@ -3460,18 +3466,7 @@ function renderSelector(){const select=$('us17CarSelect'),c=h();
  lastSelection=signature;
  renderCareerCatalog();
 }
-function refreshVisual(){const ctx=h();if(!ctx?.loaded)return;
- const idx=Number($('us17VisualIndex').value);if(!Number.isInteger(idx)||idx<0||idx>=170)return;
- const d=dataset(ctx,ctx.slot);if(!d)return;
- $('us17VisualHash').value=hex8(S.u32(d,bb(ctx.slot)+0x18+idx*4));
- const opts=[['','— '+tr('Select a slot','Auswählen')+' —']];
- for(let n=1;n<=allCount(ctx);n++){const c=S.slotInfo(ctx.save,ctx.garage,n);if(c.owned&&n!==ctx.slot)opts.push([String(n),'SLOT '+n+' · '+carName(c)]);}
- const prev=visualDonorCtx?.save===ctx.save&&visualDonorCtx?.slot===ctx.slot?$('us17VisualDonor').value:'';
- cloneOptions($('us17VisualDonor'),opts,prev);
- visualDonorCtx={save:ctx.save,slot:ctx.slot};
- $('us17VisualCopy').disabled=!$('us17VisualDonor').value;
-}
-function refresh(){renderSelector();refreshVisual();window.USUnlockPartsUI?.render();
+function refresh(){renderSelector();window.USUnlockPartsUI?.render();
  const loaded=available(),current=getCurrent(),trafficMode=!!(loaded&&current?.owned&&!current.locked&&current.traffic);
  $('page-overview').dataset.tuningMode=trafficMode?'traffic':'standard';
   // A newly selected regular car always opens the requested default Part Shop.
@@ -3482,11 +3477,9 @@ function refresh(){renderSelector();refreshVisual();window.USUnlockPartsUI?.rend
   lastTuningCar=vehicle;
   if(vehicleChanged&&!trafficMode&&tab!=='shop'){setTab('shop');return;}
 
- // Traffic Cars have no Appearance / Body Shop tab, even if a normal car's
- // last-opened tab was Shop. Force the simplified profile view.
+ // Traffic Cars use their dedicated performance profile view.
  if(trafficMode&&tab!=='tune'){setTab('tune');return;}
- for(const id of ['us17VisualApply','us17ShopAll'])$(id).disabled=!loaded||(id==='us17ShopAll'&&trafficMode);
- $('us17VisualUndo').disabled=!loaded||!undoVisual||undoVisual.file!==h().original||undoVisual.slot!==h().slot;
+ $('us17ShopAll').disabled=!loaded||trafficMode;
  $('us17ShopUndoAll').disabled=!loaded||!current?.owned||!!current?.locked||trafficMode;
  // Main career heading and navigation; no German text in the English variant.
  const labels=trafficMode?
@@ -3654,7 +3647,7 @@ function removeCar(){
  const d=dataset(c,c.slot),b=bb(c.slot);
  // Ownership flag. Keeping the previous payload avoids rewriting unknown fields.
  d[b+0x429]=0;d[b+0x428]=0;
- undoVisual=null;importIdentity=null;
+ importIdentity=null;
  change(tr('Car removed from slot '+c.slot+'. Export and test in game.','Auto aus Platz '+c.slot+' entfernt. Exportieren und im Spiel testen.'));
 }
 function shopAll(){const c=h();if(!c?.loaded)return;
@@ -3678,21 +3671,6 @@ function undoShopAll(){const c=h();if(!c?.loaded)return;
  'Serienleistung wiederhergestellt: 0 Performance-Teile, 0 Unique-Upgrades und fünf neutrale Dyno-Abstimmungen.'));
  }catch(e){warn(e.message);refresh();}
 }
-function applyVisual(copy){const c=h();if(!c?.loaded)return;
- const target=Number($('us17VisualIndex').value),to=dataset(c,c.slot),p=bb(c.slot)+0x18+target*4;
- const car=getCurrent();if(!car?.owned||!to)return warn(tr('Select an occupied slot.','Belegten Platz auswählen.'));
- let value;
- if(copy){const donor=Number($('us17VisualDonor').value);if(!Number.isInteger(donor)||donor<1)return;
- const source=dataset(c,donor);value=S.u32(source,bb(donor)+0x18+target*4);
- }else{const raw=$('us17VisualHash').value.trim().replace(/^0x/i,'');if(!/^[a-f0-9]{8}$/i.test(raw))return warn(tr('Use an eight-digit hex hash.','Achtstellige Hex-ID verwenden.'));value=parseInt(raw,16);}
- const before=S.u32(to,p);if(before===value)return;
- if(copy&&!confirm(tr('Copy a visual part reference from another car? Cross-model geometry can break.','Teilereferenz von anderem Fahrzeug übernehmen? Modellübergreifend können Darstellungsfehler entstehen.')))return;
- undoVisual={file:c.original,slot:c.slot,index:target,before};writeHash(to,p,value);
- change(tr('Saved part reference updated. Verify the part in game.','Gespeicherte Teile-ID geändert. Im Spiel überprüfen.'));
-}
-function undoBody(){const c=h(),u=undoVisual;if(!c?.loaded||!u||u.file!==c.original||c.slot!==u.slot)return;
- writeHash(dataset(c,c.slot),bb(c.slot)+0x18+u.index*4,u.before);undoVisual=null;change(tr('Body reference restored.','Body-Referenz wiederhergestellt.'));
-}
 function localizeNew(){const terms={
  'CAREER MODE / GARAGE':['CAREER MODE / GARAGE','KARRIEREMODUS / GARAGE'],
  'YOUR GARAGE':['YOUR GARAGE','DEINE GARAGE'],
@@ -3705,33 +3683,19 @@ function localizeNew(){const terms={
  'EDIT CAR':['EDIT CAR','FAHRZEUG BEARBEITEN'],
  'Selected model, ownership and model transfers.':['Selected model, ownership and model transfers.','Modell, Besitzstatus und Fahrzeugübernahme.'],
  'PERFORMANCE / PARTS SHOP':['PERFORMANCE / PARTS SHOP','LEISTUNG / TEILE-SHOP'],
- 'Install stage packages, unique upgrades or edit saved visual-part references.':['Install stage packages, unique upgrades or edit saved visual-part references.','Stufenpakete, Unique-Upgrades und optische Teile bearbeiten.'],
+ 'Install stage packages and individual Unique upgrades.':['Install stage packages and individual Unique upgrades.','Stufenpakete und einzelne Unique-Upgrades bearbeiten.'],
  'ALL STAGE 3 PACKAGES':['ALL STAGE 3 PACKAGES','ALLE PAKETE STUFE 3'],
  'Applies Stage 3 recipes across all categories. Actual game compatibility must be tested.':['Applies Stage 3 recipes across all categories. Actual game compatibility must be tested.','Wendet Stufe-3-Rezepte auf alle Kategorien an. Spielkompatibilität muss getestet werden.'],
  'INSTALL ALL PARTS':['INSTALL ALL PARTS','ALLE TEILE EINBAUEN'],
- 'BODY SHOP (EXPERIMENTAL)':['BODY SHOP (EXPERIMENTAL)','BODY SHOP (EXPERIMENTELL)'],
- 'Edit the 170 stored visual part hashes or copy a compatible part reference from another car.':['Edit the 170 stored visual part hashes or copy a compatible part reference from another car.','170 gespeicherte optische Teile-IDs bearbeiten oder von anderem Auto übernehmen.'],
- 'SAVED PART POSITION':['SAVED PART POSITION','GESPEICHERTER TEILEPLATZ'],
- 'PART HASH (HEX)':['PART HASH (HEX)','TEILE-ID (HEX)'],
- 'APPLY PART':['APPLY PART','TEIL ÜBERNEHMEN'],
- 'COPY FROM CAR':['COPY FROM CAR','VON AUTO KOPIEREN'],
- 'COPY SELECTED PART':['COPY SELECTED PART','AUSGEWÄHLTES TEIL KOPIEREN'],
- 'UNDO BODY CHANGE':['UNDO BODY CHANGE','BODY-ÄNDERUNG RÜCKGÄNGIG'],
  'ACCELERATION & TOP SPEED':['ACCELERATION & TOP SPEED','BESCHLEUNIGUNG & TEMPO'],
  'Auto-tune all five race types or adjust gearing, ECU and turbo manually.':['Auto-tune all five race types or adjust gearing, ECU and turbo manually.','Fünf Rennarten automatisch abstimmen oder Getriebe, ECU und Turbo selbst einstellen.'],
  'PROFILE & CAREER PROGRESS':['PROFILE & CAREER PROGRESS','PROFIL & KARRIEREFORTSCHRITT'],
  'MANUAL DYNO / CUSTOM SETUP':['MANUAL DYNO / CUSTOM SETUP','MANUELLES DYNO / EIGENE ABSTIMMUNG'],
- 'CUSTOM PARTS':['CUSTOM PARTS','OPTISCHE TEILE'],
- 'Advanced: enter a part code':['Advanced: enter a part code','Erweitert: Teile-Code eingeben'],
  'RESET TO STOCK':['RESET TO STOCK','AUF SERIE ZURÜCKSETZEN'],
  'Activates all 54 available performance flags and 9 Unique upgrades. Incompatible combinations are possible.':['Activates all 54 available performance flags and 9 Unique upgrades. Incompatible combinations are possible.','Aktiviert alle 54 verfügbaren Performance-Flags und 9 Unique-Upgrades. Inkompatible Kombinationen sind möglich.'],
  'ALL PERFORMANCE UPGRADES':['ALL PERFORMANCE UPGRADES','ALLE PERFORMANCE-UPGRADES'],
    'MAX OUT PERFORMANCE':['MAX OUT PERFORMANCE','ALLE LEISTUNGSTEILE AKTIVIEREN'],
    'Enables all 54 active performance flags and all 9 Unique upgrades, as in hackch MAX OUT. Some parts conflict.':['Enables all 54 active performance flags and all 9 Unique upgrades, as in hackch MAX OUT. Some parts conflict.','Aktiviert alle 54 aktiven Performance-Flags und 9 Unique-Upgrades wie bei hackch MAX OUT. Einige Teile widersprechen sich.'],
- 'COPY PART':['COPY PART','TEIL KOPIEREN'],
- 'COPY APPEARANCE FROM':['COPY APPEARANCE FROM','OPTIK KOPIEREN VON'],
- 'PART CODE':['PART CODE','TEILE-CODE'],
- 'APPEARANCE SLOT':['APPEARANCE SLOT','OPTISCHER TEILEPLATZ'],
  'Slot unlocked':['Slot unlocked','Garagenplatz entsperrt'],
  'Technical details':['Technical details','Technische Details'],
  'VEHICLE DETAILS':['VEHICLE DETAILS','FAHRZEUGDETAILS'],
@@ -3742,14 +3706,10 @@ function localizeNew(){const terms={
  for(const el of document.querySelectorAll('#page-overview *')){if(!el.children.length){const text=el.dataset.us17Original || el.textContent.trim();if(terms[text]){el.dataset.us17Original=text;el.textContent=tr(...terms[text]);}}}
 }
 function prepare(){
- const select=$('us17VisualIndex');for(let i=0;i<170;i++)select.add(new Option(tr('Appearance slot ','Optischer Teileplatz ')+String(i+1).padStart(2,'0'),String(i)));
  $('usCareerCatalogSearch').addEventListener('input',renderCareerCatalog);$('usCareerCatalogType').addEventListener('change',renderCareerCatalog);$('us17CarSelect').addEventListener('change',renderCareerCatalog);
  $('us17AddCar').onclick=installCar;$('us17RemoveCar').onclick=removeCar;$('us17ShopAll').onclick=shopAll;$('us17ShopUndoAll').onclick=undoShopAll;
- $('us17VisualIndex').onchange=refreshVisual;$('us17VisualApply').onclick=()=>applyVisual(false);
- $('us17VisualDonor').addEventListener('change',()=>{$('us17VisualCopy').disabled=!$('us17VisualDonor').value;});
- $('us17VisualCopy').onclick=()=>applyVisual(true);$('us17VisualUndo').onclick=undoBody;
  document.querySelectorAll('[data-career-tab]').forEach(b=>b.onclick=()=>setTab(b.dataset.careerTab));
- $('garageGrid').addEventListener('click',()=>queueMicrotask(()=>{undoVisual=null;refresh();}));
+ $('garageGrid').addEventListener('click',()=>queueMicrotask(refresh));
  document.querySelectorAll('[data-page="overview"]').forEach(b=>b.addEventListener('click',()=>queueMicrotask(refresh)));
  // Host's changed method is used by all pre-existing save writers.
  const orig=host.changed;host.changed=(...a)=>{const result=orig(...a);queueMicrotask(()=>{refresh();window.USUnlockPartsUI?.render();});return result;};
